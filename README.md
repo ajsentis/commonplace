@@ -15,3 +15,36 @@ The whole rulebook:
 9. Change Iara at most once a month, and write down why.
 
 Everything else is procedure, and it is in [Iara Handbook.md](Iara%20Handbook.md), currently version 1.0.
+
+## Getting started
+
+Version the vault. Section 14 of the handbook asks for it, and git gives you the history and the backup.
+
+The setup is one working directory with two remotes: this repository as a read-only source of method updates, and your own private repository for your notes.
+
+```bash
+git clone git@github.com:ajsentis/iara.git iara-vault
+cd iara-vault
+
+git remote rename origin template
+git remote set-url --push template no-push-the-template-is-read-only
+
+# create an empty private repository of your own, then:
+git remote add origin git@github.com:YOU/iara-vault.git
+git push -u origin main
+```
+
+Keep your repository private. It holds everything you think about.
+
+The notes already in `20 Resources` came with the template and are not yours. The ones tagged `#iara` are the method's own design record. Read them, then delete them or rewrite them in your own words (section 7).
+
+When the method changes, pull it in:
+
+```bash
+git fetch template
+git merge template/main
+```
+
+A conflict in `Iara Handbook.md` means you edited your copy of a rule that also moved upstream. That is what the merge is for: you see the change before you accept it.
+
+Then configure Obsidian. Appendix A has the settings, the core plugins, and the folders.
