@@ -28,13 +28,24 @@ cd iara-vault
 
 git remote rename origin template
 git remote set-url --push template no-push-the-template-is-read-only
+```
 
-# create an empty private repository of your own, then:
-git remote add origin git@github.com:YOU/iara-vault.git
+This repository is public, so `https://github.com/ajsentis/iara.git` also works if you have no SSH key on this machine.
+
+Now make your own repository and push to it. With the GitHub CLI that is one command, and it creates the repository, adds it as `origin`, and pushes:
+
+```bash
+gh repo create iara-vault --private --source=. --remote=origin --push
+```
+
+Without the CLI, create an empty private repository on GitHub first. Then run these with your own account name in place of `YOUR-NAME`:
+
+```bash
+git remote add origin git@github.com:YOUR-NAME/iara-vault.git
 git push -u origin main
 ```
 
-Keep your repository private. It holds everything you think about.
+Keep that repository private. It holds everything you think about.
 
 The notes already in `20 Resources` came with the template and are not yours. The ones tagged `#iara` are the method's own design record. Read them, then delete them or rewrite them in your own words (section 7).
 
