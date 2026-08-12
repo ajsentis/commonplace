@@ -27,4 +27,4 @@ The same shape shows up elsewhere. SP task descriptions are cheap and permanent 
 
 ## Links
 
-The rule this note produced lives in [[Iara Handbook]] §7. It is the reason [[The 9 Delights]] is cited by link rather than copied into Resources.
+The rule this note produced lives in [[Iara Handbook]] §7. [[src - The 9 Delights]] is the first note kept under its exception: the page rotted in the wild, so the link would have preserved nothing.
