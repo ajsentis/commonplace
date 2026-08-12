@@ -1,0 +1,625 @@
+# The Iara Handbook
+
+**Version 1.0, 2026-08-12**
+
+Iara is a personal knowledge system with three components. A pocket notebook captures, Super Productivity holds anything actionable, and an Obsidian vault holds reasoning and reference. One idea governs it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive. This handbook is the operating manual. It holds the rules, the daily and weekly procedures, and the maintenance cycles that keep the system from rotting. Setup is in Appendix A, and you need it once.
+
+If you read nothing else, read §1 and §3. The rest is procedure you can look up.
+
+---
+
+## 1. The laws
+
+Everything in Iara derives from these. When a rule further down seems to conflict with one of these, the law wins.
+
+1. **One destination per captured item.** Never two.
+2. **Links point outward from Obsidian.** Obsidian notes reference SP project names and external URLs. Nothing gets copied back in the other direction.
+3. **Reasoning lives in Obsidian.** No other tool gets an exception, ever, for any reason.
+4. **If the text dies with the task, it is not a permanent note.**
+5. **A permanent note gets at least one link to an existing note before you close it.** You have not finished writing an unlinked note.
+6. **Never transcribe a backlog.**
+7. **Resources stays flat.** Structure comes from links, not folders.
+8. **The weekly review happens even when the week was thin.**
+9. **Change Iara at most once a month, and write down why** (§15).
+
+---
+
+## 2. The components
+
+Three permanent components, each with one job, plus an optional fourth slot for heavyweight projects. The system works only if the boundaries hold.
+
+| Component | Job | Never holds |
+|---|---|---|
+| **Pocket notebook** | Fleeting capture, all day | Anything permanent |
+| **Super Productivity** (SP) | Everything actionable | Reasoning, reference |
+| **Obsidian** | Ideas, reasoning, reference, research | Task lists, project schedules |
+| *(optional)* **Project tool** | Logistics for one big project: dates, dollars, vendors, decisions-of-record | Thinking, research |
+
+**Organizing method:** PARA, with a hollowed-out Projects folder. Projects live in SP. Obsidian keeps only a hub note per project. Permanent notes live in Resources.
+
+### The fourth slot
+
+Some projects have enough moving logistical parts (a renovation, a move, a wedding, a big trip) that they justify a dedicated tool for a while. Treat that tool as **temporary infrastructure, not part of the system.** Stand it up for one project, tear it down after.
+
+Rules for whatever occupies the slot:
+
+- It holds logistics only. Reasoning stays in Obsidian.
+- Structure edits max once every two weeks. More than that and you are playing with the tool instead of doing the project.
+- Updates get batched into the weekly review, never done nightly.
+- **Decide the exit at setup time.** When the project ends, archive the tool and write one Obsidian note of lessons learned. That note is the durable artifact. Everything else can disappear.
+
+If the slot is empty, the system is notebook → SP + Obsidian, and it loses nothing essential.
+
+---
+
+## 3. Routing
+
+The core operation. Every captured item gets exactly one destination.
+
+| The item is… | It goes to… |
+|---|---|
+| Actionable | **Super Productivity** |
+| Logistics for the big project (date, dollar, vendor, decision) | **project tool**, if one is running; otherwise the project hub |
+| A reusable idea or principle | **Obsidian permanent note** in Resources, linked on creation |
+| Context worth keeping but not thinking | **Obsidian daily note** |
+| Nothing | Cross it out |
+
+### When two destinations seem to apply
+
+They rarely do. Usually you are treating two items as one.
+
+- **Actionable *and* a principle.** These are two different items that came from one line of handwriting. The action goes to SP tonight. The claim becomes a permanent note tonight. Neither one is a copy of the other.
+- **A decision.** The decision plus one line of why goes on the record (project tool, or the hub's *Decisions & reasoning*). The full reasoning goes to a permanent note, linked from that record. See §11.
+- **Genuinely undecidable.** `00 Inbox`, and it has a one-week lease. The weekly review either routes it or deletes it.
+
+**The five-second rule.** If routing takes longer than five seconds, you are deliberating instead of routing. Default to the cheaper option: Resources over Areas, daily note over permanent note, cross it out over Inbox.
+
+---
+
+## 4. The day
+
+### Capture, all day
+
+The notebook is the primary surface. **Star a page as you write it** if it will need routing, and date every page. The nightly pass then skims for stars instead of re-reading everything.
+
+The notebook is itself an archive. That is what makes law 6 affordable: unstarred pages are not lost, they are just not worth moving.
+
+When the notebook is not on you, the **Obsidian daily note** is the only digital fallback. Not the phone's notes app, not an email to yourself, not an SP inbox task. One fallback.
+
+### The nightly pass: 5 to 10 minutes
+
+1. Open the notebook to today's starred pages.
+2. Route each item to exactly one destination (§3).
+3. Write any permanent notes in your own words, each linked to at least one existing note before you close it.
+4. Cross out what did not graduate.
+5. Tick the checkbox in the daily note.
+
+**Two out of eleven items transferred is a good night.** One to three permanent notes a day is realistic. Zero is common and fine.
+
+### After a gap
+
+Handle only starred pages from the last 48 hours. Everything older stays on paper, permanently. Do not schedule a catch-up session, do not keep a list of the days you missed. The backlog is what kills the habit, so the backlog does not get to exist.
+
+---
+
+## 5. The weekly review: 30 minutes, same slot every week
+
+The keystone. It matters more than the nightly pass, because this is where the system self-corrects.
+
+1. **Re-read the week's permanent notes.** Sharpen the wording or delete the note. A note you cannot defend a week later was a transcription.
+2. **Link the orphans.** Anything with no backlinks gets connected or gets cut.
+3. **Empty `00 Inbox`.** Route or delete. Nothing carries over twice.
+4. **Batch the external project-tool updates here.** Big projects move at weekly cadence anyway, and nightly logistics entry is where friction shows up first.
+5. **Look for a cluster of roughly ten notes on one theme.** If you find one, write the MOC (§8). If you do not, write nothing.
+6. **Review the SP project list against reality.** Close what is done, and check that every active SP project still has a live hub note.
+7. **Check the health numbers** (§13).
+
+End state: Inbox empty, no orphan notes from this week, SP list matches what you are actually doing.
+
+---
+
+## 6. Longer cycles
+
+The weekly review keeps the contents honest. These keep the structure honest.
+
+### Monthly: 20 minutes
+
+- **Archive sweep.** Every finished project moves to `30 Archive` with the full close-out (§10). Half-archived projects are the most common source of vault confusion.
+- **Areas audit.** Read each Area note. Is it still a responsibility you hold? Retired Areas go to Archive. Keep the count under ten.
+- **Orphan sweep.** Search for notes with no backlinks that survived past the week they were written. Connect or cut.
+- **System change window.** The only time you are allowed to change Iara itself (§15). Usually the answer is no change.
+
+### Quarterly: 45 minutes
+
+- **Restore test.** Recover one note and one attachment from backup, to a scratch location. An unverified backup is not a backup (§14).
+- **SP data export.** Write the export to the same place every time.
+- **MOC health** (§8). An MOC that lists forty notes without commentary is a folder in disguise. Split it, or write the sentence that says why each group hangs together.
+- **Attachments check.** Look for images with no caption underneath (§12). Caption them or delete them.
+- **Month three only:** the plugin freeze lifts. See Appendix A.
+
+### Yearly: one sitting
+
+Read the Archive index and the year's MOCs. The question is not "what did I do" but **"which claims turned out to be wrong?"** Correct or delete those notes. A permanent note you no longer believe is worse than no note.
+
+---
+
+## 7. Writing a permanent note
+
+### The graduation test
+
+A thought becomes a permanent note when it **changes a decision you would otherwise make**. Everything else is context and belongs in the daily note.
+
+"These two things are similar" is not a permanent note. "Slab moisture gates flooring choice" is, because it rules options out.
+
+### Title it as a claim
+
+The single highest-value habit in the system.
+
+| Don't | Do |
+|---|---|
+| `Flooring` | `Slab moisture gates flooring choice` |
+| `Contractors` | `Late-discovered dependencies cost more than slow tasks` |
+| `Meal prep` | `Batch-cooked grains degrade in texture after day 4` |
+
+Claim-titles force atomicity. If you cannot state the note as a claim, it holds more than one idea. They also make the `[[` picker useful and let you read a note's link list as an argument rather than a directory.
+
+**If the title needs an "and", split the note.**
+
+### Write the links as sentences
+
+Under *Links*, write the reason for the connection, not the bare link. `[[Slab moisture gates flooring choice]]` tells you nothing in two years. "Same constraint as [[Slab moisture gates flooring choice]]: the substrate decides before preference does" is the note doing its job.
+
+### Your own words, always
+
+If you paste it or paraphrase it closely, you have moved text without thinking. The rewrite is the work. A note you cannot write without looking at the source is not ready.
+
+---
+
+## 8. Writing a MOC
+
+A Map of Content is a note about how a cluster of other notes fits together. It is the only second-order structure in the vault, because Resources is flat (law 7).
+
+### What triggers one
+
+Ten or so notes on one theme, noticed at the weekly review. You do not decide to write a MOC. You notice that the material is already there and that the `[[` picker has stopped showing you what you want.
+
+Never write one from a plan. A MOC that exists before its notes is an empty outline, and it will pull you into filing notes to satisfy it.
+
+### What it is not
+
+| It is not | Because |
+|---|---|
+| An index | A list of titles adds nothing that search does not already give you |
+| A folder | Same hierarchy the flat Resources folder exists to avoid |
+| A tag | A tag says a note belongs to a set. A MOC says why the set holds together |
+| A project hub | A hub runs one project and dies to Archive. A MOC is about a subject and stays |
+| An Area note | An Area is a responsibility you maintain. A MOC is a subject you know something about |
+
+The test: **delete the prose and keep the links. Did you lose anything?** If not, you wrote an index.
+
+### How to write one: 20 minutes, one sitting
+
+1. Open the cluster and read the titles. They are claims (§7), so the titles alone are enough to work from.
+2. **Group them into three to five groups.** This is the work. It is the only step where thinking happens.
+3. Give each group a heading and one sentence saying what its notes have in common. If that sentence is hard to write, the group is wrong.
+4. Under each heading, list the notes as sentences with reasons. Same rule as the Links section of a permanent note.
+5. End with **Open threads**: what this cluster raised and has not answered. This is what makes a MOC worth reopening.
+6. Link the MOC from the relevant Area note, then stop.
+
+If everything lands in one group, you have a permanent note rather than a MOC. Write it as a claim and wait.
+
+### Shape
+
+```markdown
+# Home Renovation MOC
+
+One paragraph: what this cluster covers, and what you now believe
+that you did not believe before writing it.
+
+## The substrate decides before preference does
+
+## Work that moves upstream is expensive
+
+## Open threads
+```
+
+**This does not get a template file.** Three templates is the whole set. A MOC written into a form becomes an index, which is the failure the rest of this section exists to prevent.
+
+### Worked example: `Home Renovation MOC`
+
+> **The substrate decides before preference does.** `Slab moisture gates flooring choice` came first and set the pattern: what is underneath rules options out before taste gets a turn. `Small rooms invert the material budget` marks the limit of that pattern. A small floor makes price irrelevant. It does nothing about moisture.
+>
+> **Work that moves upstream is expensive.** `Wall-hung fixtures move work upstream of drywall` and `Late-discovered dependencies cost more than slow tasks` are one claim at two scales. The powder room taught the specific case, the kitchen taught the general one.
+>
+> **Fixtures set the room, not the reverse.** `Panel-ready appliances constrain cabinet depth` is the clearest case: a 1.5in spec decided a walkway.
+>
+> **Open threads.** Does the upstream rule hold for anything that is not structural? Nothing here yet about scheduling trades against each other.
+
+Five notes, three groups, and one thing learned that none of the five notes says on its own. That last part is the whole justification for the format.
+
+### Maintenance
+
+- **Growing.** Add notes at the weekly review, into the group where they belong. A note that fits no group is a signal: either the MOC needs a fourth group, or the note belongs to a different cluster.
+- **Splitting.** When one group reaches about ten notes of its own, promote it to its own MOC. Leave one line and a link behind.
+- **Quarterly check** (§6). A MOC that has drifted back into a bare list gets its sentences rewritten, or gets deleted. Deleting one costs nothing, since the notes it points at are untouched.
+
+---
+
+## 9. Getting things back out
+
+Retrieval habits decay quietly, so make them explicit.
+
+1. **Quick switcher first** (`Cmd/Ctrl+O`). Type the claim, not the topic. This works because of the naming convention and for no other reason.
+2. **Full-text search second**, when you remember a phrase but not the claim.
+3. **Backlinks third.** Open the nearest hub or MOC and read outward. This is how you find the note you forgot you wrote.
+4. **Never the file tree.** If you are browsing folders, the note was titled badly. Fix the title while you are there.
+
+Every failed search is a diagnostic. When you cannot find a note you know exists, rename it to the words you searched for.
+
+---
+
+## 10. Project lifecycle
+
+### Opening
+
+1. Create the SP project.
+2. Create the hub note in `Projects/` from the template, plain project name as the title.
+3. Fill `sp-project:` and, if a fourth-slot tool exists, `external:`.
+4. Add the hub's URL to SP project bookmarks. This is the SP → Obsidian bridge.
+5. If you are standing up a fourth-slot tool, write the exit condition in the hub *now* (§2).
+
+The hub is a hub. If you catch yourself writing a checklist in it, that belongs in SP.
+
+### Running
+
+The hub collects open questions, decisions with one line of reasoning each, and links to permanent notes. It gets touched during the weekly review, not nightly.
+
+### Closing
+
+Do the whole sequence in one sitting, or the project stays half-closed for months.
+
+1. Set `status: complete` in the hub frontmatter, and add the end date.
+2. Move the hub note to `30 Archive`.
+3. **Permanent notes stay in Resources.** The project ended. The ideas did not. This distinction is the entire point of the split.
+4. Complete or delete the SP project.
+5. If a fourth-slot tool ran, export anything you want, archive the tool, and write the lessons-learned note in Resources.
+6. Check the hub's decisions: does each one link to the reasoning that survives it?
+
+### Worked example: the powder room
+
+A small project, start to finish. Read it against the dishwasher example in §11: that one shows where a given piece of text goes, this one shows how a project opens and stops.
+
+**Opening.** Three fixtures, a two-week schedule, one contractor.
+
+- SP project: `Powder Room`
+- Hub note: `Projects/Powder Room.md`, from the template
+- Frontmatter: `sp-project: Powder Room`, `started: 2026-09-14`, `external:` blank
+- SP bookmark: the hub URL
+
+`external:` stays blank on purpose. The room has one vendor and about nine decisions in it. If you find yourself wondering whether a project needs a fourth-slot tool, it does not.
+
+**Running.** Two weeks of traffic, sorted by the routing table:
+
+> **SP tasks:** "Order the wall-hung carrier", "Confirm the vanity clears the door swing", "Book the electrician for the sconce". The descriptions hold model numbers and the rough opening dimensions.
+>
+> **Daily note, `2026-09-16`:** "tile setter says the 2x2 mosaic needs a flatter substrate than what's down there." Context. It moved the schedule, not your beliefs.
+>
+> **Hub, Open questions:** "Sconces or overhead? Depends on whether the mirror ends up recessed."
+>
+> **Hub, Decisions & reasoning:** *"Wall-hung toilet. Buys back 9in of floor in a room that has 38in of it."*
+>
+> **Resources:** `Small rooms invert the material budget`. A ten-dollar-per-square-foot upgrade costs 180 dollars across an 18-square-foot floor. The tile you rule out everywhere else is affordable here. Linked to `Slab moisture gates flooring choice`, because the substrate still decides before preference does.
+>
+> **Resources:** `Wall-hung fixtures move work upstream of drywall`. The carrier gets framed before the walls close, so a late change is not a change, it is a demolition. Linked to `Late-discovered dependencies cost more than slow tasks`.
+
+**The contractor.** One person generates traffic in six places over two weeks, and none of it is the same kind of text. This is the case that exercises every boundary in the handbook at once.
+
+| When | What | Where |
+|---|---|---|
+| Before day 1 | The bids, and the one line for why this one won: *"Ruiz. The only one who asked about the stack before quoting."* | Hub, *Decisions & reasoning* |
+| Day 1, once | Phone number, license number, the agreed draw schedule | SP project notes (§11). You need it repeatedly while the job runs |
+| Ongoing | "Call Ruiz about sconce height", "Release the second draw" | SP tasks, with dates |
+| Ongoing | What they say on site: "Ruiz thinks the vent can share the existing chase" | Daily note. Context, not a principle |
+| Once, if it generalizes | `Trades who ask about the substrate before quoting are the ones who finish on budget` | Resources, into the MOC's substrate group |
+| Close-out | The verdict: name, number, and whether you would hire them again | `Home.md`, the Area note |
+
+The last row is the one that gets missed. A contractor outlives the project that introduced them, so their record cannot sit in a hub note bound for Archive. Areas hold standing facts about a responsibility you keep, and "who to call about plumbing in this house" is exactly that.
+
+So the phone number moves rather than duplicating. It lives in SP while the job runs, because that is where you are already looking at 7am. At close-out it moves to `Home.md` and the SP copy dies with the project. Same rule as §11: put it where retrieval is cheap at the time you will want it. The address changes when that time changes.
+
+Both new notes link into notes written during the kitchen, a project that is already archived. That is the split earning its keep. The kitchen is over, what it taught you is still in Resources, and it surfaced two rooms later through the `[[` picker.
+
+**Closing.** One sitting, the day the contractor leaves:
+
+1. `status: complete` and the end date in the hub frontmatter
+2. `Powder Room.md` moves to `30 Archive`
+3. `Small rooms invert the material budget` and `Wall-hung fixtures move work upstream of drywall` stay in `20 Resources`
+4. SP project marked complete
+5. Contractor's line moves from SP project notes to `Home.md`, with the verdict attached
+6. No tool to tear down, so no lessons-learned note. The hub's four decision lines are the record
+7. Check: the wall-hung decision links to the note that explains it
+
+**What survives.** The SP project becomes a worklog entry. The hub sits in Archive if you ever need the dates. Ruiz is in `Home.md`, where you will look for them in three years without remembering which room they worked on. Two claims stay in Resources, and they join `Home Renovation MOC` at the next weekly review. Those two are the only parts that will change what you do in the next bathroom.
+
+---
+
+## 11. Boundaries
+
+### Logistics versus reasoning
+
+The genuinely ambiguous case whenever a project has its own tool. Decide it once, apply it everywhere.
+
+- **The decision plus one line of why** → the project tool, on the record
+- **The full reasoning** → Obsidian permanent note, linked from that record
+
+> The project tool records *"Engineered hardwood. Solid was a warranty risk on this slab."* Obsidian holds `Slab moisture gates flooring choice` with the readings, what the installer said, and what you would do differently.
+
+Without this rule you will open the tool in a year and find a choice with no rationale, or find the tool retired and the reasoning gone with it.
+
+**The same boundary applies with no project tool.** The hub note carries the decision line under *Decisions & reasoning* and links out to the permanent note. Only the address changes.
+
+### Super Productivity versus Obsidian
+
+SP has real note-taking features, so this question comes up every time you write something down. **The test is survival: does this text still matter after the task is checked off?** No → SP. Yes → Obsidian.
+
+| Place in SP | What it is for | Lifespan |
+|---|---|---|
+| **Task description** | Scratch space for doing the task: the phone number, three measurements, steps in order. Supports markdown and checklists | Dies with the task |
+| **Project notes** | Standing operational reference you need repeatedly while the project runs: account numbers, delivery window, gate code | Dies with the project |
+| **Project bookmarks** | Links, files, commands. **Put the Obsidian hub URL here** | Dies with the project |
+
+**What never goes in SP:** reasoning, tradeoffs, why you chose X over Y, anything you would want to find in three years for a reason different from why you wrote it.
+
+**Why the boundary is shaped this way.** Retrieval in SP degrades sharply once work is finished. Completed tasks appear in the worklog by title, and getting back to a description means finding the right day and restoring the task. Nothing is lost, but it is a dig. Obsidian is the opposite: everything stays searchable forever at zero effort. So the rule follows from the tools' actual shapes. **Put things where retrieval is cheap at the time you will want them.** Operational text is needed now and never again, so friction later costs nothing. Reasoning is needed later by definition, so it goes where later is free.
+
+### Worked example: buying a dishwasher
+
+- **SP task description:** model numbers under consideration, cabinet opening measurements, a checklist (confirm depth, confirm panel kit availability, confirm delivery clears the stair turn)
+- **SP project notes:** the store's return window, the appliance account number
+- **Obsidian daily note:** "salesperson says panel kits are a 6-week lead time". Context, not a principle
+- **Obsidian permanent note:** `Panel-ready appliances constrain cabinet depth`, in your words, linked to the `Kitchen Renovation` hub and to other notes about spatial constraints
+- **Obsidian hub, under Decisions & reasoning:** one line, *"Chose the 24in panel-ready over the integrated model; integrated pushed the run 1.5in into the walkway."*
+
+When the dishwasher arrives, the task is checked and the first two bullets evaporate. The last three are still there in five years, and they are the only parts you would have missed.
+
+---
+
+## 12. Sketches and attachments
+
+1. Photograph it.
+2. Drop it into `_attachments` as `sketch-YYYY-MM-DD-topic.jpg`.
+3. Embed it: `![[sketch-2026-08-12-kitchen-island.jpg]]`.
+4. **Write one sentence underneath saying what the sketch decided.** "Moved the island 8in toward the window so the dishwasher door clears."
+
+Images are not searchable. That caption is the only thing that will ever surface the sketch again. An uncaptioned image is a candidate for deletion at the quarterly check.
+
+---
+
+## 13. Health check
+
+Run this at the weekly review. Numbers, not impressions.
+
+| Signal | Healthy | Fix if not |
+|---|---|---|
+| `00 Inbox` after review | 0 items | You are using it as a lazy destination. Route harder at capture. |
+| Permanent notes this week | 3 to 15 | Above: transcribing. Below and falling for weeks: the nightly pass has stopped. |
+| Orphan notes from this week | 0 | Connect or cut, now. |
+| Areas | Under 10 | Something in there is a Resource or a finished responsibility. |
+| Active hubs | Matches SP projects | Close the drift in either direction. |
+| Nightly checkbox ticked | 5+ nights | Three missed nights in a row is the failure pattern, not a bad week. |
+| Days since last system change | 30+ | See §15. |
+
+### Troubleshooting
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Nightly pass keeps getting skipped | The pass is too long, meaning you are transferring unstarred items | Star less during the day, transfer only stars |
+| Notes exist but you never find them | Topic titles instead of claim titles | Rename to claims as you rediscover them (§9) |
+| Vault feels like a pile | No MOCs, or MOCs with no commentary | Weekly step 5, then §8 |
+| Everything lands in the daily note | Graduation test not being applied | Ask what decision the note would change (§7) |
+| Capture scattered across apps | More than one digital fallback | Delete the others. The daily note is the only one |
+| Fourth-slot tool feels like the project | Structure editing | Freeze structure for two weeks, batch updates weekly |
+| Reasoning found in an SP task description | Survival test skipped | Move it to Resources, link it from the hub |
+| Reluctance to open the vault | Usually accumulated small debt: an unroutable inbox, an unclosed project | Do the monthly sweep before doing anything else |
+
+---
+
+## 14. Durability
+
+The vault is plain markdown, which is what makes it a long-term store. That guarantee only holds if the files exist somewhere else too.
+
+- **The vault folder gets versioned or synced.** Either works. Git gives you history and a diff of what you changed. A sync service gives you less work. Pick one and never rely on it being both.
+- **`_attachments` is the bulk of the size.** If a size limit ever forces a choice, the markdown is what must survive.
+- **SP data is not plain text.** It needs a deliberate export. Find the export in SP's settings once, then repeat it quarterly to the same location (§6).
+- **A fourth-slot tool holds your data hostage by default.** Confirm it can export before you commit to it, not when you are closing the project.
+- **Test the restore quarterly.** Recover one note and one attachment to a scratch folder. A backup you have never restored from is a hypothesis.
+
+---
+
+## 15. Changing Iara
+
+The common way a system like this fails is that maintaining it becomes the project. So changes to Iara are themselves governed.
+
+- **One change per month, at the monthly window.** Not the day the idea arrives.
+- **Write the change down** in a permanent note: what changed, what problem it solves, what you expect to be different in a month.
+- **The problem must have appeared in the health check or troubleshooting table.** A change motivated by an article you read is not a change, it is tinkering.
+- **Revisit at the next monthly window.** If nothing improved, revert. Reverting is cheap and almost never happens, which is why it must be written into the rule.
+- **Plugins count as changes.** So do new templates, new folders, and new frontmatter fields.
+- **Every change bumps this handbook.** Raise the version number and the date at the top. Minor version for a rule change, major for a change to the components themselves. The permanent note holds the reasoning, the version tells you which handbook you were following at the time.
+
+The durable core is notebook → SP + Obsidian. Everything else is scaffolding for one project at a time, and scaffolding is supposed to come down.
+
+---
+
+## Appendix A: Setup
+
+Do this once. Days 1 and 2, then stop.
+
+### Vault
+
+Create a new vault. Name it something boring and permanent, since you will type it for years.
+
+```
+00 Inbox/
+10 Areas/
+20 Resources/
+30 Archive/
+Daily/
+Projects/
+Templates/
+_attachments/
+```
+
+**`00 Inbox`**. Only for things you genuinely cannot route yet. Near-empty, emptied every weekly review.
+
+> *Example:* `Something about warranty transfer on appliances?` You know it matters. You do not yet know whether it is a task, a decision, or a principle. It sits here for a week, then gets routed or deleted.
+
+**`10 Areas`**. Ongoing responsibilities with no end date. **Keep it under ten.** Each is one note acting as a dashboard: current state, standing constraints, links to the relevant projects and MOCs.
+
+> *Example:* `Home.md` holds the house's standing facts and open threads. Age of the roof, when the HVAC was last serviced, the running list of "someday" fixes, links to `Kitchen Renovation` and the `Home Renovation MOC`. You will never finish "Home." That is what makes it an Area.
+>
+> Others: `Finances`, `Health`, `Work`. That is often the whole list.
+
+**`20 Resources`**. The bulk of the vault. Every permanent note and every MOC, flat, no subfolders.
+
+> *Example:* `Panel-ready appliances constrain cabinet depth.md` is a claim in your own words, linked to `Kitchen Renovation` and to `Slab moisture gates flooring choice`. You wrote it while picking a dishwasher. You will use it again on a different room, a different house, or when a friend asks.
+
+**`30 Archive`**. Finished projects, retired Areas, anything inert. Nothing is deleted, it is out of sight.
+
+**`Daily`**. One note per day. The digital capture fallback plus the working log.
+
+> *Example:* `2026-08-12.md` holds "plumber says the stack is cast iron," "call Dana back," and a half-formed thought about sequencing. By tomorrow one is a task in SP, one is context that stays here, and one may have graduated into Resources.
+
+**`Projects`**. One hub note per *active* project.
+
+**`_attachments`**. Sketch photos, PDFs, images. The underscore sorts it out of the way.
+
+**Areas versus Resources is the fuzziest boundary in PARA, and it does not repay deliberation.** Areas are responsibilities you maintain. Resources are things you know about. `Home` is an Area. `Panel-ready appliances constrain cabinet depth` is a Resource. Hesitate more than five seconds and it goes in Resources.
+
+### Settings to change immediately
+
+- Files & Links → **Default location for new attachments**: `_attachments`
+- Files & Links → **New link format**: shortest path (keeps links readable)
+- Files & Links → **Automatically update internal links**: on
+- Editor → **Readable line length**: on
+- Appearance → a font size you can read at 11pm, because that is when you will use it
+
+### Core plugins on
+
+| Plugin | Why |
+|---|---|
+| **Daily notes** | Capture surface. Folder `Daily/`, format `YYYY-MM-DD`, assign the daily template |
+| **Templates** | The three below. Folder `Templates/` |
+| **Backlinks** | On by default. The engine of the whole method |
+| **Outgoing links** | Shows what a note points to |
+| **Tag pane** | Light use only |
+| **Command palette** | `Cmd/Ctrl+P`, how you will do most things |
+| **Quick switcher** | `Cmd/Ctrl+O`, how you will navigate. Not the file tree |
+
+### Core plugins off
+
+- **Graph view.** Pretty, not a working tool. Nobody navigates by it, and turning it off removes a procrastination surface.
+- **Canvas, Audio recorder, Slides.** Off until a specific need appears.
+
+### Community plugins
+
+**Frozen for three months.** This is a real recommendation, not caution for its own sake. You cannot tell what you need until you have a few hundred notes, and plugin-tinkering is the most common way vaults die.
+
+At month three, verify current names and maintenance status in the in-app browser before installing anything.
+
+- **If daily notes feel manual** → *Calendar* or *Periodic Notes*
+- **If templates need dates or prompts filled in automatically** → *Templater*
+- **If you want auto-generated indexes and cannot stand maintaining MOCs by hand** → *Dataview* (highest time-sink risk of the three)
+- **If mobile capture friction is real** → look at quick-capture options then, not now
+
+After month three, plugins are governed by §15 like any other change.
+
+### Templates
+
+`Templates/Daily.md`
+
+```markdown
+## Captured
+
+## Log
+
+## Routed
+- [ ] Notebook pass done
+```
+
+Keep it this small. A daily note with twelve headings becomes a form you fill out instead of a place you think.
+
+`Templates/Permanent Note.md`
+
+```markdown
+---
+created: 
+tags: 
+---
+
+## Claim
+
+## Why it matters
+
+## Links
+```
+
+**Claim** is one paragraph in your own words. **Links** holds full sentences connecting this note to existing ones, with the reason.
+
+`Templates/Project Hub.md`
+
+```markdown
+---
+status: active
+sp-project: 
+external: 
+started: 
+---
+
+## What this is
+
+## Open questions
+
+## Decisions & reasoning
+
+## Related notes
+```
+
+`sp-project:` holds the Super Productivity project name. `external:` holds a URL if the project has a dedicated tool, otherwise blank. This frontmatter is the entire integration. You do not need automation, you need one place to click through from.
+
+### Naming conventions
+
+- Permanent notes: claims, not topics (§7)
+- MOCs: `Home Renovation MOC`, `Cooking MOC`
+- Project hubs: plain project name, `Kitchen Renovation`
+- Sketches: `sketch-YYYY-MM-DD-topic.jpg`
+- Dates always `YYYY-MM-DD`
+
+---
+
+## Appendix B: The first two weeks
+
+- **Days 1–2:** folders, templates, settings. Stop. Do not install anything.
+- **Days 3–14:** notebook all day, nightly pass every night. Write permanent notes only when a claim is obvious.
+- **Deliberately under-graduate.** The predictable failure is fifteen permanent notes a day for two weeks, then none forever. If you are producing that many, you are transcribing.
+- **Do not build MOCs.** They come from clusters that already exist, not from a plan (§8).
+- **First weekly review at day 7**, even if it feels thin.
+- **First monthly sweep at day 30.** That is also the first time you are allowed to want anything changed.
+
+---
+
+## Appendix C: Quick reference
+
+**Routing:** actionable → SP. Logistics → project tool or hub. Reusable idea → Resources, linked. Context → daily note. Nothing → cross it out.
+
+**Nightly (5–10 min):** starred pages → route → write and link → cross out → tick the box.
+
+**Weekly (30 min):** re-read the week's notes → link orphans → empty Inbox → batch tool updates → MOC if a cluster exists → reconcile SP → health numbers.
+
+**Monthly (20 min):** archive sweep → Areas audit → orphan sweep → the one allowed system change.
+
+**Quarterly (45 min):** restore test → SP export → MOC health → attachment captions.
+
+**Tests.** Survival test: does it outlive the task? Graduation test: does it change a decision? Cluster test: ten notes on a theme, then the MOC. Index test: delete a MOC's prose, and if nothing is lost it was an index. Five-second rule: stop deliberating, take the cheaper option.
+
+**After a gap:** 48 hours of starred pages. Nothing older. Ever.
