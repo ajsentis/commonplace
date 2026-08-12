@@ -1,6 +1,6 @@
 # The Iara Handbook
 
-**Version 1.3, 2026-08-12**
+**Version 1.0, 2026-08-12**
 
 Iara is a personal knowledge system with three components. A pocket notebook captures, Super Productivity holds anything actionable, and an Obsidian vault holds reasoning and reference. One idea governs it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive. This handbook is the operating manual. It holds the rules, the daily and weekly procedures, and the maintenance cycles that keep the system from rotting. Setup is in Appendix A, and you need it once.
 
@@ -63,6 +63,7 @@ The core operation. Every captured item gets exactly one destination.
 | A reusable idea or principle | **Obsidian permanent note** in Resources, linked on creation |
 | A document someone else wrote | **The link**, cited from the note that uses it. A copy only if it must survive (§7) |
 | Context worth keeping but not thinking | **Obsidian daily note** |
+| Something that happened | **Obsidian daily note**, one line under *Log*, linked to what it belongs to |
 | Nothing | Cross it out |
 
 ### When two destinations seem to apply
@@ -126,7 +127,7 @@ The weekly review keeps the contents honest. These keep the structure honest.
 ### Monthly: 20 minutes
 
 - **Archive sweep.** Every finished project moves to `30 Archive` with the full close-out (§10). Half-archived projects are the most common source of vault confusion.
-- **Areas audit.** Read each Area note. Is it still a responsibility you hold? Retired Areas go to Archive. Keep the count under ten.
+- **Areas audit.** Read each Area note. Is it still a responsibility you hold? Retired Areas go to Archive. Keep the count under ten. Rewrite *Current state* while you are in there, because it is the only text in the vault that is meant to go stale. Overwrite it. The history is in the daily notes.
 - **Orphan sweep.** Search for notes with no backlinks that survived past the week they were written. Connect or cut.
 - **System change window.** Search `tag:#iara` to collect the change notes, and read the last one before anything else. It says what to check this month. This is also the only time you are allowed to change Iara itself (§15), and usually the answer is no change.
 
@@ -244,7 +245,7 @@ that you did not believe before writing it.
 ## Open threads
 ```
 
-**This does not get a template file.** Three templates is the whole set. A MOC written into a form becomes an index, which is the failure the rest of this section exists to prevent.
+**This does not get a template file.** A template is for a note whose shape you know before you write it. A MOC's shape is the grouping, and the grouping is the work. Written into a form it becomes an index, which is the failure the rest of this section exists to prevent.
 
 ### Worked example: `Home Renovation MOC`
 
@@ -300,7 +301,7 @@ The hub collects open questions, decisions with one line of reasoning each, and 
 Do the whole sequence in one sitting, or the project stays half-closed for months.
 
 1. Set `status: complete` in the hub frontmatter, and add the end date.
-2. Move the hub note to `30 Archive`.
+2. Move the hub note to `30 Archive`. The daily-note lines that link to it follow the move, which is what the link-update setting in Appendix A is for.
 3. **Permanent notes stay in Resources.** The project ended. The ideas did not. This distinction is the entire point of the split.
 4. Complete or delete the SP project.
 5. If a fourth-slot tool ran, export anything you want, archive the tool, and write the lessons-learned note in Resources.
@@ -342,7 +343,7 @@ A small project, start to finish. Read it against the dishwasher example in §11
 | Ongoing | "Call Ruiz about sconce height", "Release the second draw" | SP tasks, with dates |
 | Ongoing | What they say on site: "Ruiz thinks the vent can share the existing chase" | Daily note. Context, not a principle |
 | Once, if it generalizes | `Trades who ask about the substrate before quoting are the ones who finish on budget` | Resources, into the MOC's substrate group |
-| Close-out | The verdict: name, number, and whether you would hire them again | `Home.md`, the Area note |
+| Close-out | The verdict: name, number, and whether you would hire them again | `Home.md`, under *Standing facts* |
 
 The last row is the one that gets missed. A contractor outlives the project that introduced them, so their record cannot sit in a hub note bound for Archive. Areas hold standing facts about a responsibility you keep, and "who to call about plumbing in this house" is exactly that.
 
@@ -430,7 +431,7 @@ Run this at the weekly review. Numbers, not impressions.
 | Areas | Under 10 | Something in there is a Resource or a finished responsibility. |
 | Active hubs | Matches SP projects | Close the drift in either direction. |
 | Nightly checkbox ticked | 5+ nights | Three missed nights in a row is the failure pattern, not a bad week. |
-| Days since last system change | 30+ | See §15. |
+| Days since last system change | 30+ | See §15. Does not apply before day 30. |
 
 ### Troubleshooting
 
@@ -462,6 +463,18 @@ The vault is plain markdown, which is what makes it a long-term store. That guar
 ## 15. Changing Iara
 
 The common way a system like this fails is that maintaining it becomes the project. So changes to Iara are themselves governed.
+
+### Setup is not change
+
+None of this applies until the first monthly sweep (Appendix B). Until then the handbook is still being written, and it sits at 1.0.
+
+A rule you cannot execute, a destination nothing defines, a section that contradicts a law: fix those on the spot. There is no month of use to argue from, so the rules below have nothing to weigh. Versioning a system while you are still building it records noise and calls it history.
+
+If a fix taught you something worth keeping, write the permanent note, the same as for anything else. A typo does not need one.
+
+At day 30 the rest of this section takes effect, and the version starts moving.
+
+### Once it is running
 
 - **One change per month, at the monthly window.** Not the day the idea arrives.
 - **Write the change down** in a permanent note tagged `#iara`: what changed, what problem it solves, what you expect to be different in a month. The tag is what makes the change notes findable as a set, and it is the only tag the method requires.
@@ -497,9 +510,11 @@ _attachments/
 
 > *Example:* `Something about warranty transfer on appliances?` You know it matters. You do not yet know whether it is a task, a decision, or a principle. It sits here for a week, then gets routed or deleted.
 
-**`10 Areas`**. Ongoing responsibilities with no end date. **Keep it under ten.** Each is one note acting as a dashboard: current state, standing constraints, links to the relevant projects and MOCs.
+**`10 Areas`**. Ongoing responsibilities with no end date. **Keep it under ten.** Each is one note acting as a dashboard, written from the Area Dashboard template: current state, standing facts, open threads, links to the relevant projects and MOCs.
 
-> *Example:* `Home.md` holds the house's standing facts and open threads. Age of the roof, when the HVAC was last serviced, the running list of "someday" fixes, links to `Kitchen Renovation` and the `Home Renovation MOC`. You will never finish "Home." That is what makes it an Area.
+> *Example:* `Home.md` holds the house's standing facts and open threads. Age of the roof, when the HVAC was last serviced, whether that unit is worth another service call or a replacement, links to `Kitchen Renovation` and the `Home Renovation MOC`. You will never finish "Home." That is what makes it an Area.
+>
+> The someday fixes are not here. "Reseal the deck" is actionable, so it goes to SP like anything else (law 1). The Area note keeps the question you have not settled yet, which is the part SP has no place for.
 >
 > Others: `Finances`, `Health`, `Work`. That is often the whole list.
 
@@ -510,6 +525,8 @@ _attachments/
 **`30 Archive`**. Finished projects, retired Areas, anything inert. Nothing is deleted, it is out of sight.
 
 **`Daily`**. One note per day. The digital capture fallback plus the working log.
+
+It is also the vault's only chronology. Anything that happened gets one dated line under *Log*, linked to the hub or Area it belongs to. That is what lets every other note in the vault stay in the present tense.
 
 > *Example:* `2026-08-12.md` holds "plumber says the stack is cast iron," "call Dana back," and a half-formed thought about sequencing. By tomorrow one is a task in SP, one is context that stays here, and one may have graduated into Resources.
 
@@ -610,12 +627,39 @@ started:
 
 `sp-project:` holds the Super Productivity project name. `external:` holds a URL if the project has a dedicated tool, otherwise blank. This frontmatter is the entire integration. You do not need automation, you need one place to click through from.
 
+`Templates/Area Dashboard.md`
+
+```markdown
+---
+status: active
+---
+
+## Current state
+
+## Standing facts
+
+## Open threads
+
+## Related notes
+```
+
+**Current state** is a short paragraph you rewrite at the monthly audit, not a log. **Standing facts** holds what §7 routes here: the numbers, the specifications, the people, each on one line, with the contractor verdicts that outlive the projects that found them (§10). **Open threads** holds the questions this responsibility keeps raising and has not settled. Questions only. The moment you know what to do about one, it is actionable and SP takes it. **Related notes** links the active hubs and the MOCs (§8).
+
+An Area note is the one place in the vault where old text gets overwritten, and it never grows a change log. Overwrite, do not append. The roof was resealed, so the line about the old sealant goes.
+
+Nothing is lost, because the event is already dated somewhere else. It went into that day's note as one line under *Log*, linked to whatever it belongs to: `Painted the house yellow [[House Painting]]`. Read the daily notes back and you have the history. Read the Area note and you have the present, which is the only reason to open it.
+
+The event and the state are two items, not one, so law 1 holds. Same split as a decision line and the reasoning behind it (§11).
+
+`status: complete` and a move to Archive retires an Area, the same way a project closes.
+
 ### Naming conventions
 
 - Permanent notes: claims, not topics (§7)
 - Kept sources: `src - The 9 Delights` (§7)
 - MOCs: `Home Renovation MOC`, `Cooking MOC`
 - Project hubs: plain project name, `Kitchen Renovation`
+- Area notes: plain responsibility name, `Home`
 - Sketches: `sketch-YYYY-MM-DD-topic.jpg`
 - Dates always `YYYY-MM-DD`
 
@@ -628,7 +672,7 @@ started:
 - **Deliberately under-graduate.** The predictable failure is fifteen permanent notes a day for two weeks, then none forever. If you are producing that many, you are transcribing.
 - **Do not build MOCs.** They come from clusters that already exist, not from a plan (§8).
 - **First weekly review at day 7**, even if it feels thin.
-- **First monthly sweep at day 30.** That is also the first time you are allowed to want anything changed.
+- **First monthly sweep at day 30.** That is also the first time you are allowed to want anything changed, and where §15 takes effect. Until then the handbook is a draft you fix in place at 1.0.
 
 ---
 

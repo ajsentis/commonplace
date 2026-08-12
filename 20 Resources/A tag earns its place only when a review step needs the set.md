@@ -17,13 +17,13 @@ One tag passes today. `#iara` collects the change notes, because §15 says to re
 
 ## Change record
 
-**Handbook 1.2 to 1.3**, 2026-08-12.
+**Setup fix**, 2026-08-12. The handbook stays at 1.0 (§15).
 
 **What changed.** §6's monthly window now opens by searching `tag:#iara` and reading the last change note. §15 says to tag change notes on the way in, and its revisit bullet points back at §6.
 
 **Problem it solves.** §15 told you to revisit the last change and never said how to find it. That works while there is one change note. It stops working at about six, which is the point where you most need the history.
 
-**What to check in a month.** Did the search return every change note? A change note written without the tag is invisible to the step that exists to read it.
+**Where it stands.** The search returns all five notes written so far, so nothing has been written without the tag yet. That is the only failure mode: a change note missing the tag is invisible to the step that exists to read it.
 
 ## Links
 

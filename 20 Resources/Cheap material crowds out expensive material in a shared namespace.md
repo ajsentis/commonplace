@@ -15,7 +15,7 @@ The same shape shows up elsewhere. SP task descriptions are cheap and permanent 
 
 ## Change record
 
-**Handbook 1.0 to 1.1**, 2026-08-12.
+**Setup fix**, 2026-08-12. The handbook stays at 1.0 (§15).
 
 **What changed.** §7 gains "Reference is not a permanent note". Default is to keep the link and not the document. A kept copy goes in Resources with a `src - ` prefix. Routing, naming conventions, and the troubleshooting table updated to match.
 
@@ -23,7 +23,7 @@ The same shape shows up elsewhere. SP task descriptions are cheap and permanent 
 
 **Options rejected.** A `25 Sources/` folder, which is a ninth folder and a routing decision at capture time. A `type: reference` frontmatter field, which the quick switcher cannot see, so it would not have fixed the symptom.
 
-**What to check in a month.** Are there any `src - ` notes at all? If none, the default is doing its job and the escape hatch cost nothing. If more than a handful, ask what is driving the collecting, because the rule is meant to make keeping a copy the exception.
+**Where it stands.** One `src - ` note exists, which is the intended rate. It is cited from this note as an example of the rule, not from a note that uses it, so §7's second condition is not met yet. Either a claim comes out of `The 9 Delights` or the copy goes. Recheck the count at the first monthly sweep: more than a handful means something is driving the collecting.
 
 ## Links
 

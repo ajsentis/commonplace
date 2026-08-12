@@ -14,4 +14,4 @@ The whole rulebook:
 8. The weekly review happens even when the week was thin.
 9. Change Iara at most once a month, and write down why.
 
-Everything else is procedure, and it is in [Iara Handbook.md](Iara%20Handbook.md), currently version 1.3.
+Everything else is procedure, and it is in [Iara Handbook.md](Iara%20Handbook.md), currently version 1.0.

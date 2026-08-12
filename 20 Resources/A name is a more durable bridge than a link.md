@@ -15,15 +15,17 @@ Naming both sides after the same thing removes the object entirely. There is not
 
 ## Change record
 
-**Handbook 1.1 to 1.2**, 2026-08-12.
+**Setup fix**, 2026-08-12. The handbook stays at 1.0 (§15).
 
 **What changed.** §10 step 4, §11's SP table, and the powder room example said to put the Obsidian hub URL in SP project bookmarks. No clean clickable address into a vault exists, so SP project notes now carry the hub note's **title** instead. Law 2 gained the matching clause: what crosses back is a name, never content. Bookmarks go back to holding things that genuinely have addresses.
 
 **Problem it solves.** The instruction could not be followed as written. `obsidian://` needs the vault name baked in and does not survive a rename or a phone.
 
-**Why this did not wait for the monthly window.** §15 exists to stop tinkering, meaning new rules adopted out of enthusiasm. A procedure that cannot be executed is a defect. Leaving it in place for three weeks would only teach the wrong habit. Whether §15 should say this explicitly is itself a question for the next window.
+**Why this did not wait for the monthly window.** §15 exists to stop tinkering, meaning new rules adopted out of enthusiasm. A procedure that cannot be executed is a defect. Leaving it in place for three weeks would only teach the wrong habit.
 
-**What to check in a month.** Has any SP project name drifted from its hub title? If so the bridge is doing work it should not have to, and the fix is renaming, not adding a pointer.
+That last point is now in the handbook rather than in this note. §15 says setup is not change: until the first monthly sweep, a rule you cannot execute gets fixed on the spot and the version stays at 1.0.
+
+**Where it stands.** No projects exist, so nothing has drifted. The check starts with the first one. If an SP project name and its hub title ever differ, rename one of them. The bridge should never need a pointer to hold it up.
 
 ## Links
 
