@@ -1,6 +1,6 @@
 # The Iara Handbook
 
-**Version 1.1, 2026-08-12**
+**Version 1.2, 2026-08-12**
 
 Iara is a personal knowledge system with three components. A pocket notebook captures, Super Productivity holds anything actionable, and an Obsidian vault holds reasoning and reference. One idea governs it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive. This handbook is the operating manual. It holds the rules, the daily and weekly procedures, and the maintenance cycles that keep the system from rotting. Setup is in Appendix A, and you need it once.
 
@@ -13,7 +13,7 @@ If you read nothing else, read §1 and §3. The rest is procedure you can look u
 Everything in Iara derives from these. When a rule further down seems to conflict with one of these, the law wins.
 
 1. **One destination per captured item.** Never two.
-2. **Links point outward from Obsidian.** Obsidian notes reference SP project names and external URLs. Nothing gets copied back in the other direction.
+2. **Links point outward from Obsidian.** Obsidian notes reference SP project names and external URLs. What travels the other way is a name, never content: SP carries the hub note's title so you can find it, and nothing else crosses.
 3. **Reasoning lives in Obsidian.** No other tool gets an exception, ever, for any reason.
 4. **If the text dies with the task, it is not a permanent note.**
 5. **A permanent note gets at least one link to an existing note before you close it.** You have not finished writing an unlinked note.
@@ -286,7 +286,7 @@ Every failed search is a diagnostic. When you cannot find a note you know exists
 1. Create the SP project.
 2. Create the hub note in `Projects/` from the template, plain project name as the title.
 3. Fill `sp-project:` and, if a fourth-slot tool exists, `external:`.
-4. Add the hub's URL to SP project bookmarks. This is the SP → Obsidian bridge.
+4. Put the hub note's title in the SP project notes. This is the SP → Obsidian bridge, and it is a name rather than a link, because no clickable address into a vault survives a rename or a second device. You retype it into the quick switcher (§9).
 5. If you are standing up a fourth-slot tool, write the exit condition in the hub *now* (§2).
 
 The hub is a hub. If you catch yourself writing a checklist in it, that belongs in SP.
@@ -315,7 +315,7 @@ A small project, start to finish. Read it against the dishwasher example in §11
 - SP project: `Powder Room`
 - Hub note: `Projects/Powder Room.md`, from the template
 - Frontmatter: `sp-project: Powder Room`, `started: 2026-09-14`, `external:` blank
-- SP bookmark: the hub URL
+- SP project notes: `Powder Room`, the hub note's title, which is also the SP project name
 
 `external:` stays blank on purpose. The room has one vendor and about nine decisions in it. If you find yourself wondering whether a project needs a fourth-slot tool, it does not.
 
@@ -386,8 +386,10 @@ SP has real note-taking features, so this question comes up every time you write
 | Place in SP | What it is for | Lifespan |
 |---|---|---|
 | **Task description** | Scratch space for doing the task: the phone number, three measurements, steps in order. Supports markdown and checklists | Dies with the task |
-| **Project notes** | Standing operational reference you need repeatedly while the project runs: account numbers, delivery window, gate code | Dies with the project |
-| **Project bookmarks** | Links, files, commands. **Put the Obsidian hub URL here** | Dies with the project |
+| **Project notes** | Standing operational reference you need repeatedly while the project runs: account numbers, delivery window, gate code, **the hub note's title** | Dies with the project |
+| **Project bookmarks** | Links, files, commands that genuinely have addresses: the supplier's site, a spec sheet, a delivery tracker | Dies with the project |
+
+**The bridge runs on names, not links.** SP project notes hold the hub's title, the hub's frontmatter holds `sp-project`, and the two strings match. Name both after the project and there is nothing to remember. A shared name also survives what a URL does not: a vault rename, a move to a phone, an export and re-import, or replacing SP itself.
 
 **What never goes in SP:** reasoning, tradeoffs, why you chose X over Y, anything you would want to find in three years for a reason different from why you wrote it.
 
