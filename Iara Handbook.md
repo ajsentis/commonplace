@@ -1,6 +1,6 @@
 # The Iara Handbook
 
-**Version 1.0, 2026-08-12**
+**Version 1.1, 2026-08-12**
 
 Iara is a personal knowledge system with three components. A pocket notebook captures, Super Productivity holds anything actionable, and an Obsidian vault holds reasoning and reference. One idea governs it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive. This handbook is the operating manual. It holds the rules, the daily and weekly procedures, and the maintenance cycles that keep the system from rotting. Setup is in Appendix A, and you need it once.
 
@@ -61,6 +61,7 @@ The core operation. Every captured item gets exactly one destination.
 | Actionable | **Super Productivity** |
 | Logistics for the big project (date, dollar, vendor, decision) | **project tool**, if one is running; otherwise the project hub |
 | A reusable idea or principle | **Obsidian permanent note** in Resources, linked on creation |
+| A document someone else wrote | **The link**, cited from the note that uses it. A copy only if it must survive (§7) |
 | Context worth keeping but not thinking | **Obsidian daily note** |
 | Nothing | Cross it out |
 
@@ -172,6 +173,26 @@ Under *Links*, write the reason for the connection, not the bare link. `[[Slab m
 ### Your own words, always
 
 If you paste it or paraphrase it closely, you have moved text without thinking. The rewrite is the work. A note you cannot write without looking at the source is not ready.
+
+### Reference is not a permanent note
+
+A document you did not write is not a permanent note. It carries no claim of yours, it is not in your own words, and it is not atomic. Filing it as one puts topics back into the namespace that §9 needs to stay claims.
+
+**Default: keep the link, not the document.** Cite the URL from the permanent note that uses it. The source has done its job by being read.
+
+**Keep a copy only when the document itself has to survive.** A manual, a warranty, a page that will rot, anything with no stable address. Save it in Resources, titled with the `src - ` prefix:
+
+```
+src - The 9 Delights
+src - Bosch SHX78 install manual
+```
+
+The prefix earns its ugliness twice. It tells you which kind of note you are looking at while you type, and typing `src` lists every source you kept.
+
+Two things this rule does not cover:
+
+- **Standing facts about something you maintain** are not reference. Paint colors, filter sizes, a contractor's number: those belong in the Area note, and §10 shows the pattern.
+- **A kept source is still linked.** At least one permanent note has to cite it, or you did not need the copy.
 
 ---
 
@@ -414,7 +435,7 @@ Run this at the weekly review. Numbers, not impressions.
 | Symptom | Actual cause | Fix |
 |---|---|---|
 | Nightly pass keeps getting skipped | The pass is too long, meaning you are transferring unstarred items | Star less during the day, transfer only stars |
-| Notes exist but you never find them | Topic titles instead of claim titles | Rename to claims as you rediscover them (§9) |
+| Notes exist but you never find them | Topic titles instead of claim titles, or kept sources diluting the switcher | Rename to claims as you rediscover them (§9). Prefix the sources (§7) |
 | Vault feels like a pile | No MOCs, or MOCs with no commentary | Weekly step 5, then §8 |
 | Everything lands in the daily note | Graduation test not being applied | Ask what decision the note would change (§7) |
 | Capture scattered across apps | More than one digital fallback | Delete the others. The daily note is the only one |
@@ -590,6 +611,7 @@ started:
 ### Naming conventions
 
 - Permanent notes: claims, not topics (§7)
+- Kept sources: `src - The 9 Delights` (§7)
 - MOCs: `Home Renovation MOC`, `Cooking MOC`
 - Project hubs: plain project name, `Kitchen Renovation`
 - Sketches: `sketch-YYYY-MM-DD-topic.jpg`
