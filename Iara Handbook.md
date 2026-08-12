@@ -1,6 +1,6 @@
 # The Iara Handbook
 
-**Version 1.2, 2026-08-12**
+**Version 1.3, 2026-08-12**
 
 Iara is a personal knowledge system with three components. A pocket notebook captures, Super Productivity holds anything actionable, and an Obsidian vault holds reasoning and reference. One idea governs it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive. This handbook is the operating manual. It holds the rules, the daily and weekly procedures, and the maintenance cycles that keep the system from rotting. Setup is in Appendix A, and you need it once.
 
@@ -128,7 +128,7 @@ The weekly review keeps the contents honest. These keep the structure honest.
 - **Archive sweep.** Every finished project moves to `30 Archive` with the full close-out (§10). Half-archived projects are the most common source of vault confusion.
 - **Areas audit.** Read each Area note. Is it still a responsibility you hold? Retired Areas go to Archive. Keep the count under ten.
 - **Orphan sweep.** Search for notes with no backlinks that survived past the week they were written. Connect or cut.
-- **System change window.** The only time you are allowed to change Iara itself (§15). Usually the answer is no change.
+- **System change window.** Search `tag:#iara` to collect the change notes, and read the last one before anything else. It says what to check this month. This is also the only time you are allowed to change Iara itself (§15), and usually the answer is no change.
 
 ### Quarterly: 45 minutes
 
@@ -286,7 +286,7 @@ Every failed search is a diagnostic. When you cannot find a note you know exists
 1. Create the SP project.
 2. Create the hub note in `Projects/` from the template, plain project name as the title.
 3. Fill `sp-project:` and, if a fourth-slot tool exists, `external:`.
-4. Put the hub note's title in the SP project notes. This is the SP → Obsidian bridge, and it is a name rather than a link, because no clickable address into a vault survives a rename or a second device. You retype it into the quick switcher (§9).
+4. Put the hub note's title in the SP project notes. This is the SP → Obsidian bridge. It is a name rather than a link, because no clickable address into a vault survives a rename or a second device. You retype it into the quick switcher (§9).
 5. If you are standing up a fourth-slot tool, write the exit condition in the hub *now* (§2).
 
 The hub is a hub. If you catch yourself writing a checklist in it, that belongs in SP.
@@ -389,7 +389,7 @@ SP has real note-taking features, so this question comes up every time you write
 | **Project notes** | Standing operational reference you need repeatedly while the project runs: account numbers, delivery window, gate code, **the hub note's title** | Dies with the project |
 | **Project bookmarks** | Links, files, commands that genuinely have addresses: the supplier's site, a spec sheet, a delivery tracker | Dies with the project |
 
-**The bridge runs on names, not links.** SP project notes hold the hub's title, the hub's frontmatter holds `sp-project`, and the two strings match. Name both after the project and there is nothing to remember. A shared name also survives what a URL does not: a vault rename, a move to a phone, an export and re-import, or replacing SP itself.
+**The bridge runs on names, not links.** SP project notes hold the hub's title, the hub's frontmatter holds `sp-project`, and the two strings match. Name both after the project and there is nothing to remember. A shared name also survives what a URL does not. A vault rename, a move to a phone, an export and re-import, or replacing SP itself.
 
 **What never goes in SP:** reasoning, tradeoffs, why you chose X over Y, anything you would want to find in three years for a reason different from why you wrote it.
 
@@ -464,9 +464,9 @@ The vault is plain markdown, which is what makes it a long-term store. That guar
 The common way a system like this fails is that maintaining it becomes the project. So changes to Iara are themselves governed.
 
 - **One change per month, at the monthly window.** Not the day the idea arrives.
-- **Write the change down** in a permanent note: what changed, what problem it solves, what you expect to be different in a month.
+- **Write the change down** in a permanent note tagged `#iara`: what changed, what problem it solves, what you expect to be different in a month. The tag is what makes the change notes findable as a set, and it is the only tag the method requires.
 - **The problem must have appeared in the health check or troubleshooting table.** A change motivated by an article you read is not a change, it is tinkering.
-- **Revisit at the next monthly window.** If nothing improved, revert. Reverting is cheap and almost never happens, which is why it must be written into the rule.
+- **Revisit at the next monthly window**, which starts by collecting the tagged notes (§6). If nothing improved, revert. Reverting is cheap and almost never happens, which is why it must be written into the rule.
 - **Plugins count as changes.** So do new templates, new folders, and new frontmatter fields.
 - **Every change bumps this handbook.** Raise the version number and the date at the top. Minor version for a rule change, major for a change to the components themselves. The permanent note holds the reasoning, the version tells you which handbook you were following at the time.
 

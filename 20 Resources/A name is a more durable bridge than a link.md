@@ -5,7 +5,7 @@ tags: iara
 
 ## Claim
 
-When two tools have to reference each other, a shared name outlives a link. The link is faster to follow and dies first. It breaks on a rename, a second device, an export and re-import, or the day you replace one of the tools. A name breaks on none of those, because retyping it costs two seconds and the cost is the same in every tool you ever move to.
+When two tools have to reference each other, a shared name outlives a link. The link is faster to follow and dies first. It breaks on a rename, a second device, an export and re-import, or the day you replace one of the tools. A name breaks on none of those. Retyping it costs two seconds, and it costs the same two seconds in every tool you ever move to.
 
 ## Why it matters
 
@@ -21,10 +21,10 @@ Naming both sides after the same thing removes the object entirely. There is not
 
 **Problem it solves.** The instruction could not be followed as written. `obsidian://` needs the vault name baked in and does not survive a rename or a phone.
 
-**Why this did not wait for the monthly window.** §15 exists to stop tinkering, meaning new rules adopted out of enthusiasm. A procedure that cannot be executed is a defect, and leaving it in place for three weeks would have taught the wrong habit to whoever followed it. Whether §15 should say this explicitly is itself a question for the next window.
+**Why this did not wait for the monthly window.** §15 exists to stop tinkering, meaning new rules adopted out of enthusiasm. A procedure that cannot be executed is a defect. Leaving it in place for three weeks would only teach the wrong habit. Whether §15 should say this explicitly is itself a question for the next window.
 
 **What to check in a month.** Has any SP project name drifted from its hub title? If so the bridge is doing work it should not have to, and the fix is renaming, not adding a pointer.
 
 ## Links
 
-Sharpens law 2 in [[Iara Handbook]], and is the general form of the specific rule in §11. Same shape as [[Cheap material crowds out expensive material in a shared namespace]]: both are about which of two options quietly degrades while continuing to look fine.
+Sharpens law 2 in [[Iara Handbook]], and is the general form of the specific rule in §11. Same shape as [[Cheap material crowds out expensive material in a shared namespace]]. Both are about which of two options degrades quietly while it still looks fine.
