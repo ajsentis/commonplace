@@ -4,7 +4,7 @@
 
 Iara is a personal knowledge system with three components. A pocket notebook captures, Super Productivity holds anything actionable, and an Obsidian vault holds reasoning and reference. One idea governs it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive. This handbook is the operating manual. It holds the rules, the daily and weekly procedures, and the maintenance cycles that keep the system from rotting. Setup is in Appendix A, and you need it once.
 
-If you read nothing else, read §1 and §3. The rest is procedure you can look up.
+If you read nothing else, read §1 through §3: the laws, the folders they govern, and the routing that fills them. The rest is procedure you can look up.
 
 ---
 
@@ -24,7 +24,7 @@ Everything in Iara derives from these. When a rule further down seems to conflic
 
 ---
 
-## 2. The components
+## 2. The components and the folders
 
 Three permanent components, each with one job, plus an optional fourth slot for heavyweight projects. The system works only if the boundaries hold.
 
@@ -36,6 +36,47 @@ Three permanent components, each with one job, plus an optional fourth slot for 
 | *(optional)* **Project tool** | Logistics for one big project: dates, dollars, vendors, decisions-of-record | Thinking, research |
 
 **Organizing method:** PARA, with a hollowed-out Projects folder. Projects live in SP. Obsidian keeps only a hub note per project. Permanent notes and everything kept for reference live in Resources (§7).
+
+### Inside the vault
+
+Eight folders, and that is the whole structure. Which one an item lands in follows from two questions: how long does it have to survive, and do you maintain it or merely know it.
+
+| Folder | What it holds | What it is for |
+|---|---|---|
+| **`00 Inbox`** | Only what you genuinely cannot route yet | A one-week lease, not a destination |
+| **`10 Areas`** | Ongoing responsibilities, one dashboard note each | The present state of what you maintain |
+| **`20 Resources`** | Claims, MOCs, and everything kept for reference (§7) | Everything you know or keep. The bulk of the vault |
+| **`30 Archive`** | Finished projects, retired Areas, anything inert | Out of sight. Nothing is deleted |
+| **`Daily`** | One note per day | Capture fallback, working log, and the only chronology |
+| **`Projects`** | One hub note per *active* project | The Obsidian end of a project that lives in SP (§10) |
+| **`Templates`** | The four templates (Appendix A) | Note types whose shape you know in advance |
+| **`_attachments`** | Sketch photos, PDFs, images | The underscore sorts it out of the way |
+
+The numbers hold the PARA four in order in the file tree, and the order runs from most urgent to most inert. Nothing nests inside any of them. Resources stays flat by law, and the rest hold one note per thing, so there is nothing to nest.
+
+**`00 Inbox` is near-empty by design.** It is where you admit you cannot route something yet, and it costs a week.
+
+> *Example:* `Something about warranty transfer on appliances?` You know it matters. You do not yet know whether it is a task, a decision, or a principle. It sits here for a week, then gets routed or deleted (§5).
+
+**`10 Areas` holds responsibilities, not topics.** Each is one note acting as a dashboard, from the Area Dashboard template: current state, standing facts, open threads, links to the relevant projects and MOCs. **Keep it under ten.**
+
+> *Example:* `Home.md` holds the house's standing facts and open threads. Age of the roof, when the HVAC was last serviced, whether that unit is worth another service call or a replacement, links to `Kitchen Renovation` and the `Home Renovation MOC`. You will never finish "Home." That is what makes it an Area.
+>
+> The someday fixes are not here. "Reseal the deck" is actionable, so it goes to SP like anything else (law 1). The Area note keeps the question you have not settled yet, which is the part SP has no place for.
+>
+> Others: `Finances`, `Health`, `Work`. That is often the whole list.
+
+**`20 Resources` is where most of the vault ends up.** It takes anything useful that is neither a responsibility nor a project, which is a wide net: your own claims and everything you keep for reference, side by side and flat. It is also the only folder with rules about what the notes inside it look like, and §7 is those rules.
+
+> *Example:* `Panel-ready appliances constrain cabinet depth.md` is a claim in your own words, linked to `Kitchen Renovation` and to `Slab moisture gates flooring choice`. You wrote it while picking a dishwasher. You will use it again on a different room, a different house, or when a friend asks.
+>
+> Next to it sits `Kitchen paint colors.md`, which is four lines of brand, colour, and sheen. No claim, no links, and nothing wrong with it. You will open it in six years holding a chipped cabinet door.
+
+**`Daily` is the vault's only chronology.** Anything that happened gets one dated line under *Log*, linked to the hub or Area it belongs to. That is what lets every other note in the vault stay in the present tense, and what makes overwriting an Area note safe.
+
+> *Example:* `2026-08-12.md` holds "plumber says the stack is cast iron," "call Dana back," and a half-formed thought about sequencing. By tomorrow one is a task in SP, one is context that stays here, and one may have graduated into Resources.
+
+**Areas versus Resources is the fuzziest boundary in PARA, and it does not repay deliberation.** Areas are responsibilities you maintain. Resources are things you know about or keep. `Home` is an Area. `Panel-ready appliances constrain cabinet depth` is a Resource, and so is `Kitchen paint colors`. Hesitate more than five seconds and it goes in Resources.
 
 ### The fourth slot
 
@@ -556,37 +597,7 @@ Templates/
 _attachments/
 ```
 
-**`00 Inbox`**. Only for things you genuinely cannot route yet. Near-empty, emptied every weekly review.
-
-> *Example:* `Something about warranty transfer on appliances?` You know it matters. You do not yet know whether it is a task, a decision, or a principle. It sits here for a week, then gets routed or deleted.
-
-**`10 Areas`**. Ongoing responsibilities with no end date. **Keep it under ten.** Each is one note acting as a dashboard, written from the Area Dashboard template: current state, standing facts, open threads, links to the relevant projects and MOCs.
-
-> *Example:* `Home.md` holds the house's standing facts and open threads. Age of the roof, when the HVAC was last serviced, whether that unit is worth another service call or a replacement, links to `Kitchen Renovation` and the `Home Renovation MOC`. You will never finish "Home." That is what makes it an Area.
->
-> The someday fixes are not here. "Reseal the deck" is actionable, so it goes to SP like anything else (law 1). The Area note keeps the question you have not settled yet, which is the part SP has no place for.
->
-> Others: `Finances`, `Health`, `Work`. That is often the whole list.
-
-**`20 Resources`**. The bulk of the vault, and PARA's reference drawer: anything useful that is not a responsibility and not a project. Permanent notes, MOCs, explainers, literature notes, kept sources, raw reference, collections. Flat, no subfolders. §7 has the full list and the rules each kind follows.
-
-> *Example:* `Panel-ready appliances constrain cabinet depth.md` is a claim in your own words, linked to `Kitchen Renovation` and to `Slab moisture gates flooring choice`. You wrote it while picking a dishwasher. You will use it again on a different room, a different house, or when a friend asks.
->
-> Next to it sits `Kitchen paint colors.md`, which is four lines of brand, colour, and sheen. No claim, no links, and nothing wrong with it. You will open it in six years holding a chipped cabinet door.
-
-**`30 Archive`**. Finished projects, retired Areas, anything inert. Nothing is deleted, it is out of sight.
-
-**`Daily`**. One note per day. The digital capture fallback plus the working log.
-
-It is also the vault's only chronology. Anything that happened gets one dated line under *Log*, linked to the hub or Area it belongs to. That is what lets every other note in the vault stay in the present tense.
-
-> *Example:* `2026-08-12.md` holds "plumber says the stack is cast iron," "call Dana back," and a half-formed thought about sequencing. By tomorrow one is a task in SP, one is context that stays here, and one may have graduated into Resources.
-
-**`Projects`**. One hub note per *active* project.
-
-**`_attachments`**. Sketch photos, PDFs, images. The underscore sorts it out of the way.
-
-**Areas versus Resources is the fuzziest boundary in PARA, and it does not repay deliberation.** Areas are responsibilities you maintain. Resources are things you know about or keep. `Home` is an Area. `Panel-ready appliances constrain cabinet depth` is a Resource, and so is `Kitchen paint colors`. Hesitate more than five seconds and it goes in Resources.
+Create them empty and do not add a ninth. §2 says what each one is for, and §7 covers the one with rules inside it.
 
 ### Settings to change immediately
 
