@@ -1,8 +1,8 @@
 # The Iara Handbook
 
-**Version 1.0, 2026-08-12**
+**Version 1.0, 2026-08-13**
 
-Iara (Inbox, Area, Resource, Archive) is an organizational scheme based on PARA, with the Projects folder hollowed out: projects live in the task manager, and the vault keeps one hub note for each.
+Iara (Inbox, Areas, Resources, Archive) is an organizational scheme based on PARA, with the Projects folder hollowed out: projects live in the task manager, and the vault keeps one hub note for each.
 
 Iara has three components:
 
@@ -272,15 +272,15 @@ If everything lands in one group, you have a permanent note rather than a MOC. W
 
 ### Worked example: `Home Renovation MOC`
 
-> **The substrate decides before preference does.** `Slab moisture gates flooring choice` set the pattern: what is underneath rules options out before taste gets a turn. `Small rooms invert the material budget` marks its limit — a small floor makes price irrelevant, and does nothing about moisture.
+> **The substrate decides before preference does.** `Slab moisture gates flooring choice` came first and set the pattern: what is underneath rules options out before taste gets a turn. `Small rooms invert the material budget` marks its limit, since a small floor makes price irrelevant and does nothing about moisture. `Trades who ask about the substrate before quoting are the ones who finish on budget` is the same fact seen from the hiring side. Reference for this group: `How radiant floor heating works` is why the question came up at all, and `Fine Homebuilding — subfloor prep, Mar 2024` is where the thresholds came from.
 >
 > **Work that moves upstream is expensive.** `Wall-hung fixtures move work upstream of drywall` and `Late-discovered dependencies cost more than slow tasks` are one claim at two scales. The powder room taught the specific case, the kitchen the general one.
 >
 > **Fixtures set the room, not the reverse.** `Panel-ready appliances constrain cabinet depth`: a 1.5in spec decided a walkway.
 >
-> **Open threads.** Does the upstream rule hold for anything that is not structural? Nothing here yet about scheduling trades against each other.
+> **Open threads.** Does the upstream rule hold for anything that is not structural? Nothing here yet about scheduling trades against each other. The substrate group is close to ten notes, and splits if it gets there.
 
-Five notes, three groups, and one thing learned that none of the five says on its own. That last part is the whole justification for the format.
+Six notes, three groups, and one thing learned that none of the six says on its own. That last part is the whole justification for the format.
 
 ### Maintenance
 
@@ -619,3 +619,36 @@ An Area note is the one place in the vault where old text gets overwritten, and 
 **Tests.** Survival: does it outlive the task? Graduation: does it change a decision? Ownership: is the thinking yours, so it is claim-titled and linked? Cluster: ten notes on a theme, then the MOC. Index: delete a MOC's prose, and if nothing is lost it was one. Five seconds: stop deliberating, take the cheaper option.
 
 **After a gap:** 48 hours of starred pages. Nothing older. Ever.
+
+---
+
+## Appendix D: Choosing a tool
+
+An example that crosses sections instead of sitting inside one. The case is a household budget system, and the shape is general: you need a tool for some part of your life, you do not know which one, and the choosing produces text that has to be routed like everything else.
+
+**The instinct is close and drops one piece.** Research it in Resources, put the setup in SP, then record the answer in the Area note. Three correct destinations and no record of the decision. §3 splits a decision in two: the choice with one line of why goes on the record, the reasoning goes to a note linked from it. With no project and no project tool there is no record, because an Area note has *Standing facts* and not *Decisions & reasoning*.
+
+**So it is a project, and the research is the tell.** Anything you can settle in one task does not need a survey first. Choosing a system, importing history, setting categories, and running a trial month is a project the size of the powder room, and the hub costs one file. Open it before the research rather than after (§10): SP project `Budget System`, hub `Projects/Budget System.md`, `external:` blank, and *Open questions* holding "which system" while that is still an open question. The hub catches the decision, so it has to exist before the decision does.
+
+Then the traffic sorts itself.
+
+| What | Where |
+|---|---|
+| What each candidate does, what it costs, whether it exports | `Household budget system options`, reference, titled for lookup and unlinked (§7) |
+| The choice and one line of why | Hub, *Decisions & reasoning*, citing the options note |
+| "Import the 2025 statements", "Set the category list" | SP tasks in `Budget System` |
+| The login, the import format that finally worked | SP project notes. Dies with the setup |
+| Whatever a month of use teaches, if it changes a decision | Resources, claim-titled and linked (§7) |
+| What you settled on and where it exports to | `Finances.md`, *Standing facts*, at close-out |
+
+**Keep the options note a list.** It carries a lookup title, so writing "and this is why we picked it" into it makes reference carry your thinking, which is the one hybrid §7 exists to prevent. The commentary leaves for a note of its own, the same as any collection. Date it: a comparison of products goes stale without ever becoming wrong, which is not a failure the yearly read catches (§6).
+
+**Make the export a column, not a discovery** (§14). A budget tool accumulates years of data you cannot re-enter, so whether you can get it out is a selection criterion. Finding out at the point you want to leave is finding out too late.
+
+**It is not a fourth slot.** A fourth slot is scaffolding for one project and comes down after (§2). This is permanent infrastructure for a domain, like a bank account, so the exit rule does not apply and the ordinary boundaries do: transactions and categories, nothing actionable, no reasoning. Every budget tool ships goals and reminders, and every one of those is SP's job.
+
+**Do not pre-write the claim.** You have not used the thing yet. If one comes it arrives after a month, and it will not be about the tool.
+
+**Closing,** the day the trial month ends: `status: complete` and the end date; the hub to `30 Archive`; the SP project completed; one line into `Finances.md` under *Standing facts* naming what you use and where it exports to. The options note stays in Resources, and it is the part you will actually reopen — in two years, when the tool has started to annoy you and you are about to redo the survey you already did.
+
+This assumes `10 Areas/Finances.md` and an SP project named `Finances` exist already (§2). Without the Area project, "review the category list" is actionable and belongs to no project, so it has nowhere to land.
