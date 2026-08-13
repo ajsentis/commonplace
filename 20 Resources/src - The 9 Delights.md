@@ -1,3 +1,5 @@
+Kept verbatim rather than linked. The list started as a Twitter/X post and now travels as reposts and screenshots, so there is no address that will still resolve in five years. Everything below is someone else's write-up of it, not a summary of ours.
+
 Several years ago a Twitter/X user by the handle of Brooks Otterlake posted about creating a new lifestyle philosophy called The Nine Delights. It is a list of nine categories that you should partake in at least 3 categories a day. It’s circulating the internet again and it really grabbed my attention and made me think about what I was actually accomplishing every day. How mindful was I being in remembering to bring these community connections and joy filled experiences into my life on the daily? It’s always nice for a reminder.  
 
 **The Nine Delights** 

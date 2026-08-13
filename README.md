@@ -47,7 +47,7 @@ git push -u origin main
 
 Keep that repository private. It holds everything you think about.
 
-The notes already in `20 Resources` came with the template and are not yours. The ones tagged `#iara` are the method's own design record, and they link out to the few untagged claims that came out of the same work. Read them, then delete them or rewrite them in your own words (section 7).
+The vault ships with a worked example, and none of it is yours. `10 Areas/Home.md` is an Area dashboard. `Projects/Powder Room.md` is a hub for a project still running, and `30 Archive/Kitchen Renovation.md` is the same thing after close-out. `20 Resources` holds what those projects produced: six claim-titled permanent notes, the MOC that groups them, and one of each kind of reference — an explainer, a literature note, kept sources, a raw list, and a collection. Read them for the shapes, then delete the lot and capture your own (section 7).
 
 When the method changes, pull it in:
 
