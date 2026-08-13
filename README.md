@@ -45,7 +45,7 @@ cp -r iara-template/.obsidian .
 cp iara-template/Templates/*.md Templates/
 ```
 
-Those are the only two things you take out of it. What you copy becomes yours, and nothing upstream shares a path with it again.
+Those are the only two things you take out of it. What you copy becomes yours, and nothing upstream shares a path with it again. Your root `.obsidian/` is deliberately not versioned, because it is machine-specific and because an untracked file cannot collide with anything. Appendix A is the record of what is in it.
 
 Now make your own repository and push to it. With the GitHub CLI that is one command, and it creates the repository, adds it as `origin`, and pushes:
 
@@ -77,7 +77,13 @@ Skip this if your vault is new.
 
 If you cloned before the example moved into `iara-template/`, the first merge needs care. Git reads the move as a rename and follows it. A note of yours at a path the example also used, most often `10 Areas/Home.md`, gets carried into `iara-template/` and vanishes from your Areas. It does this silently. No conflict warns you, and the folder it lands in is the one this README tells you to delete.
 
-Merge in stages instead:
+Your root `.obsidian/` moves too, and it was tracked under the old layout. Copy it somewhere outside the vault before you start:
+
+```bash
+cp -r .obsidian ../obsidian-backup
+```
+
+Then merge in stages:
 
 ```bash
 git fetch template
@@ -85,9 +91,10 @@ git merge template/main --no-commit --no-ff
 git checkout HEAD -- "00 Inbox" "10 Areas" "20 Resources" "30 Archive" Daily Projects Templates _attachments
 git checkout template/main -- iara-template
 git commit
+cp -r ../obsidian-backup/. .obsidian/
 ```
 
-The first checkout keeps every note you wrote. The second puts the example back as it ships. Drop any folder your vault does not have, because `git checkout` fails on a path it cannot find. Do this once and the collision is gone, and every update after it is the two-line merge above.
+The first checkout keeps every note you wrote. The second puts the example back as it ships. The last line restores your settings, untracked this time. Drop any folder your vault does not have, because `git checkout` fails on a path it cannot find. Do this once and the collision is gone, and every update after it is the two-line merge above.
 
 Then configure Obsidian. Appendix A has the settings, the core plugins, and the folders. Once you have read the example, add `iara-template` to Settings → Files & Links → Excluded files. Deleting it instead works until the day an update touches it, which lands as a conflict on a folder you thought you were rid of.
 
