@@ -649,3 +649,5 @@ Three candidates went into `Household budget system options`: a spreadsheet, YNA
 The claim in week six is the other thing worth watching. It arrived after a month of use. It is about money rather than schedules, and it still linked cleanly into a claim the kitchen produced about lateness. Nobody planned that link. Rule 5 asks for one before you close the note, and asking is what finds it.
 
 **Closing,** the day the first full month reconciled: `status: complete` and `ended: 2026-06-15`; `Budget System.md` to `30 Archive`; the SP project completed; one line into `Finances.md` under *Standing facts* naming what runs and where it backs up. The claim stays in `20 Resources`. So does the options note, dated, and that note is the only part anyone reopens: two years on, when the tool has started to grate and somebody is about to redo the survey from scratch.
+
+The tool is not the lesson. Any of the three could have won and every address in that table would read the same.
