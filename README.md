@@ -47,7 +47,7 @@ git push -u origin main
 
 Keep that repository private. It holds everything you think about.
 
-The notes already in `20 Resources` came with the template and are not yours. The ones tagged `#iara` are the method's own design record. Read them, then delete them or rewrite them in your own words (section 7).
+The notes already in `20 Resources` came with the template and are not yours. The ones tagged `#iara` are the method's own design record, and they link out to the few untagged claims that came out of the same work. Read them, then delete them or rewrite them in your own words (section 7).
 
 When the method changes, pull it in:
 

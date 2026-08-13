@@ -16,7 +16,7 @@ Everything in Iara derives from these. When a rule further down seems to conflic
 2. **Links point outward from Obsidian.** Obsidian notes reference SP project names and external URLs. What travels the other way is a name, never content: SP carries the hub note's title so you can find it, and nothing else crosses.
 3. **Reasoning lives in Obsidian.** No other tool gets an exception, ever, for any reason.
 4. **If the text dies with the task, it is not a permanent note.**
-5. **A permanent note gets at least one link to an existing note before you close it.** You have not finished writing an unlinked note.
+5. **A permanent note gets at least one link to an existing note before you close it.** You have not finished writing an unlinked claim. Reference is not held to this (§7).
 6. **Never transcribe a backlog.**
 7. **Resources stays flat.** Structure comes from links, not folders.
 8. **The weekly review happens even when the week was thin.**
@@ -35,7 +35,7 @@ Three permanent components, each with one job, plus an optional fourth slot for 
 | **Obsidian** | Ideas, reasoning, reference, research | Task lists, project schedules |
 | *(optional)* **Project tool** | Logistics for one big project: dates, dollars, vendors, decisions-of-record | Thinking, research |
 
-**Organizing method:** PARA, with a hollowed-out Projects folder. Projects live in SP. Obsidian keeps only a hub note per project. Permanent notes live in Resources.
+**Organizing method:** PARA, with a hollowed-out Projects folder. Projects live in SP. Obsidian keeps only a hub note per project. Permanent notes and everything kept for reference live in Resources (§7).
 
 ### The fourth slot
 
@@ -61,6 +61,7 @@ The core operation. Every captured item gets exactly one destination.
 | Actionable | **Super Productivity** |
 | Logistics for the big project (date, dollar, vendor, decision) | **project tool**, if one is running; otherwise the project hub |
 | A reusable idea or principle | **Obsidian permanent note** in Resources, linked on creation |
+| Something you will look up rather than think about | **Obsidian reference note** in Resources, unlinked is fine. One line about something you maintain goes in the Area note instead (§7) |
 | A document someone else wrote | **The link**, cited from the note that uses it. A copy only if it must survive (§7) |
 | Context worth keeping but not thinking | **Obsidian daily note** |
 | Something that happened | **Obsidian daily note**, one line under *Log*, linked to what it belongs to |
@@ -109,14 +110,14 @@ Handle only starred pages from the last 48 hours. Everything older stays on pape
 The keystone. It matters more than the nightly pass, because this is where the system self-corrects.
 
 1. **Re-read the week's permanent notes.** Sharpen the wording or delete the note. A note you cannot defend a week later was a transcription.
-2. **Link the orphans.** Anything with no backlinks gets connected or gets cut.
+2. **Link the orphan claims.** A permanent note with no backlinks gets connected or gets cut. Reference is exempt and always was: it is stored, not thought about, and it earns its place by being there when you look (§7).
 3. **Empty `00 Inbox`.** Route or delete. Nothing carries over twice.
 4. **Batch the external project-tool updates here.** Big projects move at weekly cadence anyway, and nightly logistics entry is where friction shows up first.
 5. **Look for a cluster of roughly ten notes on one theme.** If you find one, write the MOC (§8). If you do not, write nothing.
 6. **Review the SP project list against reality.** Close what is done, and check that every active SP project still has a live hub note.
 7. **Check the health numbers** (§13).
 
-End state: Inbox empty, no orphan notes from this week, SP list matches what you are actually doing.
+End state: Inbox empty, no orphan permanent notes from this week, SP list matches what you are actually doing.
 
 ---
 
@@ -128,7 +129,7 @@ The weekly review keeps the contents honest. These keep the structure honest.
 
 - **Archive sweep.** Every finished project moves to `30 Archive` with the full close-out (§10). Half-archived projects are the most common source of vault confusion.
 - **Areas audit.** Read each Area note. Is it still a responsibility you hold? Retired Areas go to Archive. Keep the count under ten. Rewrite *Current state* while you are in there, because it is the only text in the vault that is meant to go stale. Overwrite it. The history is in the daily notes.
-- **Orphan sweep.** Search for notes with no backlinks that survived past the week they were written. Connect or cut.
+- **Orphan sweep.** Search for permanent notes with no backlinks that survived past the week they were written. Connect or cut. Unlinked reference in the results is not a finding, and the titles tell you which is which (§7).
 - **System change window.** Search `tag:#iara` to collect the change notes, and read the last one before anything else. It says what to check this month. This is also the only time you are allowed to change Iara itself (§15), and usually the answer is no change.
 
 ### Quarterly: 45 minutes
@@ -145,15 +146,46 @@ Read the Archive index and the year's MOCs. The question is not "what did I do" 
 
 ---
 
-## 7. Writing a permanent note
+## 7. What lives in Resources
 
-### The graduation test
+Resources is PARA's reference drawer: everything worth keeping that is not a responsibility and not a project. Areas hold what you maintain, `Projects` holds what you are finishing, Resources holds the rest. It is most of the vault.
+
+Permanent notes are one resident of several. They are the ones that carry your reasoning, and they are the only ones the claim rule governs.
+
+### The residents
+
+| Kind | Titled | Example |
+|---|---|---|
+| **Permanent note** | as a claim | `Slab moisture gates flooring choice` |
+| **MOC** (§8) | by topic | `Home Renovation MOC` |
+| **Explainer** | by topic | `How radiant floor heating works` |
+| **Literature note** | by source | `Fine Homebuilding — subfloor prep, Mar 2024` |
+| **Kept source** | `src - ` and the document's own title | `src - Bosch SHX78 install manual` |
+| **Raw reference** | by what you will type to find it | `Kitchen paint colors` |
+| **Collection** | by what it collects | `Books read 2026` |
+
+Flat, no subfolders (law 7).
+
+### The line that matters is not the title
+
+It is **whose thinking the note carries.**
+
+- **Yours.** Permanent notes, and the MOCs built over them. A permanent note is titled as a claim and gets at least one link before you close it (law 5). This is the material the vault exists for, and both rules on it are load-bearing.
+- **Someone else's, or nobody's.** Everything else in the table. Stored rather than thought about, titled for lookup, and fine sitting unlinked until something needs it.
+
+Your own words do not decide which side a note falls on. A literature note is entirely in your words and still holds someone else's thinking: the summary is shorter than the source, not yours. An explainer describes a mechanism you did not invent. Both are reference. What makes a note yours is the claim, which is also the thing you are on the hook for at the yearly review (§6).
+
+That distinction is what the linking rule runs on. Reasoning that is not connected to your other reasoning is inert, so law 5 makes you connect it while you still remember why. Reference has no such job. A warranty PDF is not thinking about anything, and demanding a link to justify it produces a fake link, not a connected vault.
+
+### Writing a permanent note
+
+#### The graduation test
 
 A thought becomes a permanent note when it **changes a decision you would otherwise make**. Everything else is context and belongs in the daily note.
 
 "These two things are similar" is not a permanent note. "Slab moisture gates flooring choice" is, because it rules options out.
 
-### Title it as a claim
+#### Title it as a claim
 
 The single highest-value habit in the system.
 
@@ -167,33 +199,48 @@ Claim-titles force atomicity. If you cannot state the note as a claim, it holds 
 
 **If the title needs an "and", split the note.**
 
-### Write the links as sentences
+#### Why the claim rule stays here and nowhere else
+
+It is a filter. If you cannot state the idea as a claim, you usually do not have one yet. You have a topic, and topics quietly accumulate ideas until the note is too tangled to split. That pressure is worth applying to anything meant to carry thinking.
+
+Applied to a paint code it is theater. Forcing `Kitchen paint colors` into `The kitchen trim is Simply White in satin` buys no rigour and costs you the plain words you would have searched for. A rule that works by forcing thought does nothing where there is no thought to force.
+
+#### Write the links as sentences
 
 Under *Links*, write the reason for the connection, not the bare link. `[[Slab moisture gates flooring choice]]` tells you nothing in two years. "Same constraint as [[Slab moisture gates flooring choice]]: the substrate decides before preference does" is the note doing its job.
 
-### Your own words, always
+#### Your own words, always
 
 If you paste it or paraphrase it closely, you have moved text without thinking. The rewrite is the work. A note you cannot write without looking at the source is not ready.
 
-### Reference is not a permanent note
+This is a rule about permanent notes and literature notes, the two kinds you write. Raw reference gets copied on purpose. Rephrasing a model number is not thinking, it is a transcription error waiting to happen.
 
-A document you did not write is not a permanent note. It carries no claim of yours, it is not in your own words, and it is not atomic. Filing it as one puts topics back into the namespace that §9 needs to stay claims.
+### Writing reference
 
-**Default: keep the link, not the document.** Cite the URL from the permanent note that uses it. The source has done its job by being read.
+**Title it with the words you will type to get it back.** That is the whole convention. It is also what keeps a full drawer from costing the claims anything: you type `flooring moisture` when you want the argument and `kitchen paint` when you want the codes, so the two sets never contend for the same query in the switcher.
 
-**Keep a copy only when the document itself has to survive.** A manual, a warranty, a page that will rot, anything with no stable address. Save it in Resources, titled with the `src - ` prefix:
+**No template.** §8's test applies. A template is for a note whose shape you know before you write it, and reference is not one shape but five, from a three-line paint list to a page of notes on an article.
+
+**Literature notes.** One source, summarized in your words, titled by source so you can see at a glance whose material it is. Write one when a source is worth revisiting and has not yet produced a claim of yours. When it does, that claim becomes its own note and cites this one.
+
+**Explainers.** How something works. Topic-titled on purpose, because a description is not an argument. Keep the pair straight: `How radiant floor heating works` is the mechanism, `Radiant floors rule out thin flooring over slab` is what you concluded from it, and only the second one is claim-titled and linked on creation.
+
+**Collections.** `Recipes to try`, `Books read 2026`. A list, kept as a list. A collection that starts growing commentary is turning into thinking, and the thinking leaves for a note of its own.
+
+**Kept sources.** Default: keep the link, not the document. Cite the URL from the note that uses it. The source has done its job by being read.
+
+Keep a copy only when the document itself has to survive. A manual, a warranty, a page that will rot, anything with no stable address. Title it with the `src - ` prefix:
 
 ```
 src - The 9 Delights
 src - Bosch SHX78 install manual
 ```
 
-The prefix earns its ugliness twice. It tells you which kind of note you are looking at while you type, and typing `src` lists every source you kept.
+The prefix earns its ugliness twice. It marks verbatim third-party text, which is the one kind of reference you could later mistake for your own summary, and typing `src` lists every source you kept. If the source is a PDF or a scan, the file goes in `_attachments` and the `src - ` note embeds it with one line saying what it is and why you kept it (§12).
 
-Two things this rule does not cover:
+A kept copy does not need a permanent note citing it to earn its place. The must-survive test already decided that. What it needs is a title you would search for and an honest answer to why a link would not have done.
 
-- **Standing facts about something you maintain** are not reference. Paint colors, filter sizes, a contractor's number: those belong in the Area note, and §10 shows the pattern.
-- **A kept source is still linked.** At least one permanent note has to cite it, or you did not need the copy.
+**Standing facts versus reference notes.** A fact about something you maintain goes in the Area note under *Standing facts*, as long as it fits on one line: filter size, the contractor's number, the year the roof went on (§10). When a fact outgrows a line it becomes a reference note and the Area note links to it. Four surfaces with a brand, a colour, and a sheen each is `Kitchen paint colors`, not four lines in `Home.md`. An Area note is a dashboard, and a dashboard with a filing cabinet inside it stops being readable at a glance, which was the only thing it was for.
 
 ---
 
@@ -221,7 +268,7 @@ The test: **delete the prose and keep the links. Did you lose anything?** If not
 
 ### How to write one: 20 minutes, one sitting
 
-1. Open the cluster and read the titles. They are claims (§7), so the titles alone are enough to work from.
+1. Open the cluster and read the titles. A cluster is permanent notes, so the titles are claims (§7) and they alone are enough to work from.
 2. **Group them into three to five groups.** This is the work. It is the only step where thinking happens.
 3. Give each group a heading and one sentence saying what its notes have in common. If that sentence is hard to write, the group is wrong.
 4. Under each heading, list the notes as sentences with reasons. Same rule as the Links section of a permanent note.
@@ -229,6 +276,8 @@ The test: **delete the prose and keep the links. Did you lose anything?** If not
 6. Link the MOC from the relevant Area note, then stop.
 
 If everything lands in one group, you have a permanent note rather than a MOC. Write it as a claim and wait.
+
+Reference on the subject can hang off the group it belongs to, under the same sentence-with-a-reason rule. This is where the unlinked drawer usually gets picked up, and it is a side effect of writing the MOC rather than a reason to write one. The groups still come from the claims.
 
 ### Shape
 
@@ -271,7 +320,7 @@ Five notes, three groups, and one thing learned that none of the five notes says
 
 Retrieval habits decay quietly, so make them explicit.
 
-1. **Quick switcher first** (`Cmd/Ctrl+O`). Type the claim, not the topic. This works because of the naming convention and for no other reason.
+1. **Quick switcher first** (`Cmd/Ctrl+O`). Type the claim if the note is your own thinking, the topic or the source if it is reference. This works because of the naming convention and for no other reason: each kind is titled with the words you would use to ask for it (§7).
 2. **Full-text search second**, when you remember a phrase but not the claim.
 3. **Backlinks third.** Open the nearest hub or MOC and read outward. This is how you find the note you forgot you wrote.
 4. **Never the file tree.** If you are browsing folders, the note was titled badly. Fix the title while you are there.
@@ -426,8 +475,8 @@ Run this at the weekly review. Numbers, not impressions.
 | Signal | Healthy | Fix if not |
 |---|---|---|
 | `00 Inbox` after review | 0 items | You are using it as a lazy destination. Route harder at capture. |
-| Permanent notes this week | 3 to 15 | Above: transcribing. Below and falling for weeks: the nightly pass has stopped. |
-| Orphan notes from this week | 0 | Connect or cut, now. |
+| Permanent notes this week | 3 to 15 | Above: transcribing. Below and falling for weeks: the nightly pass has stopped. Reference notes do not count toward this. |
+| Orphan permanent notes from this week | 0 | Connect or cut, now. Unlinked reference is not an orphan (§7). |
 | Areas | Under 10 | Something in there is a Resource or a finished responsibility. |
 | Active hubs | Matches SP projects | Close the drift in either direction. |
 | Nightly checkbox ticked | 5+ nights | Three missed nights in a row is the failure pattern, not a bad week. |
@@ -438,7 +487,8 @@ Run this at the weekly review. Numbers, not impressions.
 | Symptom | Actual cause | Fix |
 |---|---|---|
 | Nightly pass keeps getting skipped | The pass is too long, meaning you are transferring unstarred items | Star less during the day, transfer only stars |
-| Notes exist but you never find them | Topic titles instead of claim titles, or kept sources diluting the switcher | Rename to claims as you rediscover them (§9). Prefix the sources (§7) |
+| Notes exist but you never find them | A permanent note carrying a topic title, or reference titled as something other than what you would type for it | Rename to what you searched for as you rediscover them (§9). Claims for your thinking, plain words for the rest (§7) |
+| Resources fills with material you never reopen | Keeping copies the link would have covered | Apply the must-survive test (§7). Delete the rest; the source is still where it was |
 | Vault feels like a pile | No MOCs, or MOCs with no commentary | Weekly step 5, then §8 |
 | Everything lands in the daily note | Graduation test not being applied | Ask what decision the note would change (§7) |
 | Capture scattered across apps | More than one digital fallback | Delete the others. The daily note is the only one |
@@ -518,9 +568,11 @@ _attachments/
 >
 > Others: `Finances`, `Health`, `Work`. That is often the whole list.
 
-**`20 Resources`**. The bulk of the vault. Every permanent note and every MOC, flat, no subfolders.
+**`20 Resources`**. The bulk of the vault, and PARA's reference drawer: anything useful that is not a responsibility and not a project. Permanent notes, MOCs, explainers, literature notes, kept sources, raw reference, collections. Flat, no subfolders. §7 has the full list and the rules each kind follows.
 
 > *Example:* `Panel-ready appliances constrain cabinet depth.md` is a claim in your own words, linked to `Kitchen Renovation` and to `Slab moisture gates flooring choice`. You wrote it while picking a dishwasher. You will use it again on a different room, a different house, or when a friend asks.
+>
+> Next to it sits `Kitchen paint colors.md`, which is four lines of brand, colour, and sheen. No claim, no links, and nothing wrong with it. You will open it in six years holding a chipped cabinet door.
 
 **`30 Archive`**. Finished projects, retired Areas, anything inert. Nothing is deleted, it is out of sight.
 
@@ -534,7 +586,7 @@ It is also the vault's only chronology. Anything that happened gets one dated li
 
 **`_attachments`**. Sketch photos, PDFs, images. The underscore sorts it out of the way.
 
-**Areas versus Resources is the fuzziest boundary in PARA, and it does not repay deliberation.** Areas are responsibilities you maintain. Resources are things you know about. `Home` is an Area. `Panel-ready appliances constrain cabinet depth` is a Resource. Hesitate more than five seconds and it goes in Resources.
+**Areas versus Resources is the fuzziest boundary in PARA, and it does not repay deliberation.** Areas are responsibilities you maintain. Resources are things you know about or keep. `Home` is an Area. `Panel-ready appliances constrain cabinet depth` is a Resource, and so is `Kitchen paint colors`. Hesitate more than five seconds and it goes in Resources.
 
 ### Settings to change immediately
 
@@ -606,6 +658,8 @@ tags:
 
 **Claim** is one paragraph in your own words. **Links** holds full sentences connecting this note to existing ones, with the reason.
 
+This template is for permanent notes and nothing else. Reference gets no template and no frontmatter: a paint list is a paint list, and a form around it would only be a form (§7).
+
 `Templates/Project Hub.md`
 
 ```markdown
@@ -643,7 +697,7 @@ status: active
 ## Related notes
 ```
 
-**Current state** is a short paragraph you rewrite at the monthly audit, not a log. **Standing facts** holds what §7 routes here: the numbers, the specifications, the people, each on one line, with the contractor verdicts that outlive the projects that found them (§10). **Open threads** holds the questions this responsibility keeps raising and has not settled. Questions only. The moment you know what to do about one, it is actionable and SP takes it. **Related notes** links the active hubs and the MOCs (§8).
+**Current state** is a short paragraph you rewrite at the monthly audit, not a log. **Standing facts** holds what §7 routes here: the numbers, the specifications, the people, each on one line, with the contractor verdicts that outlive the projects that found them (§10). A fact that no longer fits on one line becomes a reference note in Resources, and this section links to it. **Open threads** holds the questions this responsibility keeps raising and has not settled. Questions only. The moment you know what to do about one, it is actionable and SP takes it. **Related notes** links the active hubs and the MOCs (§8).
 
 An Area note is the one place in the vault where old text gets overwritten, and it never grows a change log. Overwrite, do not append. The roof was resealed, so the line about the old sealant goes.
 
@@ -656,6 +710,9 @@ The event and the state are two items, not one, so law 1 holds. Same split as a 
 ### Naming conventions
 
 - Permanent notes: claims, not topics (§7)
+- Reference: the words you would type to find it, `Kitchen paint colors` (§7)
+- Literature notes: the source, `Fine Homebuilding — subfloor prep, Mar 2024` (§7)
+- Explainers: the topic, `How radiant floor heating works` (§7)
 - Kept sources: `src - The 9 Delights` (§7)
 - MOCs: `Home Renovation MOC`, `Cooking MOC`
 - Project hubs: plain project name, `Kitchen Renovation`
@@ -678,16 +735,16 @@ The event and the state are two items, not one, so law 1 holds. Same split as a 
 
 ## Appendix C: Quick reference
 
-**Routing:** actionable → SP. Logistics → project tool or hub. Reusable idea → Resources, linked. Context → daily note. Nothing → cross it out.
+**Routing:** actionable → SP. Logistics → project tool or hub. Reusable idea → Resources, claim-titled and linked. Something to look up later → Resources, plain title, unlinked is fine. Context → daily note. Nothing → cross it out.
 
 **Nightly (5–10 min):** starred pages → route → write and link → cross out → tick the box.
 
-**Weekly (30 min):** re-read the week's notes → link orphans → empty Inbox → batch tool updates → MOC if a cluster exists → reconcile SP → health numbers.
+**Weekly (30 min):** re-read the week's notes → link orphan claims → empty Inbox → batch tool updates → MOC if a cluster exists → reconcile SP → health numbers.
 
 **Monthly (20 min):** archive sweep → Areas audit → orphan sweep → the one allowed system change.
 
 **Quarterly (45 min):** restore test → SP export → MOC health → attachment captions.
 
-**Tests.** Survival test: does it outlive the task? Graduation test: does it change a decision? Cluster test: ten notes on a theme, then the MOC. Index test: delete a MOC's prose, and if nothing is lost it was an index. Five-second rule: stop deliberating, take the cheaper option.
+**Tests.** Survival test: does it outlive the task? Graduation test: does it change a decision? Ownership test: is the thinking yours? If so it is claim-titled and linked before you close it, and if not it is titled for lookup and owes nothing. Cluster test: ten notes on a theme, then the MOC. Index test: delete a MOC's prose, and if nothing is lost it was an index. Five-second rule: stop deliberating, take the cheaper option.
 
 **After a gap:** 48 hours of starred pages. Nothing older. Ever.
