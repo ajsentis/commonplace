@@ -4,7 +4,7 @@
 
 Iara is a personal knowledge system with three components. A pocket notebook captures, Super Productivity holds anything actionable, and an Obsidian vault holds reasoning and reference. One idea governs it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive. This handbook is the operating manual. It holds the rules, the daily and weekly procedures, and the maintenance cycles that keep the system from rotting. Setup is in Appendix A, and you need it once.
 
-If you read nothing else, read §1 and §3. The rest is procedure you can look up.
+If you read nothing else, read §1 through §3: the laws, the containers they govern, and the routing that fills them. The rest is procedure you can look up.
 
 ---
 
@@ -24,7 +24,7 @@ Everything in Iara derives from these. When a rule further down seems to conflic
 
 ---
 
-## 2. The components
+## 2. The components and their structure
 
 Three permanent components, each with one job, plus an optional fourth slot for heavyweight projects. The system works only if the boundaries hold.
 
@@ -36,6 +36,74 @@ Three permanent components, each with one job, plus an optional fourth slot for 
 | *(optional)* **Project tool** | Logistics for one big project: dates, dollars, vendors, decisions-of-record | Thinking, research |
 
 **Organizing method:** PARA, with a hollowed-out Projects folder. Projects live in SP. Obsidian keeps only a hub note per project. Permanent notes and everything kept for reference live in Resources (§7).
+
+### Inside the vault
+
+Eight folders, and that is the whole structure. Which one an item lands in follows from two questions: how long does it have to survive, and do you maintain it or merely know it.
+
+| Folder | What it holds | What it is for |
+|---|---|---|
+| **`00 Inbox`** | Only what you genuinely cannot route yet | A one-week lease, not a destination |
+| **`10 Areas`** | Ongoing responsibilities, one dashboard note each | The present state of what you maintain |
+| **`20 Resources`** | Claims, MOCs, and everything kept for reference (§7) | Everything you know or keep. The bulk of the vault |
+| **`30 Archive`** | Finished projects, retired Areas, anything inert | Out of sight. Nothing is deleted |
+| **`Daily`** | One note per day | Capture fallback, working log, and the only chronology |
+| **`Projects`** | One hub note per *active* project | The Obsidian end of a project that lives in SP (§10) |
+| **`Templates`** | The four templates (Appendix A) | Note types whose shape you know in advance |
+| **`_attachments`** | Sketch photos, PDFs, images | The underscore sorts it out of the way |
+
+The numbers hold the PARA four in order in the file tree, and the order runs from most urgent to most inert. Nothing nests inside any of them. Resources stays flat by law, and the rest hold one note per thing, so there is nothing to nest.
+
+**`00 Inbox` is near-empty by design.** It is where you admit you cannot route something yet, and it costs a week.
+
+> *Example:* `Something about warranty transfer on appliances?` You know it matters. You do not yet know whether it is a task, a decision, or a principle. It sits here for a week, then gets routed or deleted (§5).
+
+**`10 Areas` holds responsibilities, not topics.** Each is one note acting as a dashboard, from the Area Dashboard template: current state, standing facts, open threads, links to the relevant projects and MOCs. **Keep it under ten.**
+
+> *Example:* `Home.md` holds the house's standing facts and open threads. Age of the roof, when the HVAC was last serviced, whether that unit is worth another service call or a replacement, links to `Kitchen Renovation` and the `Home Renovation MOC`. You will never finish "Home." That is what makes it an Area.
+>
+> The someday fixes are not here. "Reseal the deck" is actionable, so it goes to SP like anything else (law 1). The Area note keeps the question you have not settled yet, which is the part SP has no place for.
+>
+> Others: `Finances`, `Health`, `Work`. That is often the whole list.
+
+**`20 Resources` is where most of the vault ends up.** It takes anything useful that is neither a responsibility nor a project, which is a wide net: your own claims and everything you keep for reference, side by side and flat. It is also the only folder with rules about what the notes inside it look like, and §7 is those rules.
+
+> *Example:* `Panel-ready appliances constrain cabinet depth.md` is a claim in your own words, linked to `Kitchen Renovation` and to `Slab moisture gates flooring choice`. You wrote it while picking a dishwasher. You will use it again on a different room, a different house, or when a friend asks.
+>
+> Next to it sits `Kitchen paint colors.md`, which is four lines of brand, colour, and sheen. No claim, no links, and nothing wrong with it. You will open it in six years holding a chipped cabinet door.
+
+**`Daily` is the vault's only chronology.** Anything that happened gets one dated line under *Log*, linked to the hub or Area it belongs to. That is what lets every other note in the vault stay in the present tense, and what makes overwriting an Area note safe.
+
+> *Example:* `2026-08-12.md` holds "plumber says the stack is cast iron," "call Dana back," and a half-formed thought about sequencing. By tomorrow one is a task in SP, one is context that stays here, and one may have graduated into Resources.
+
+**Areas versus Resources is the fuzziest boundary in PARA, and it does not repay deliberation.** Areas are responsibilities you maintain. Resources are things you know about or keep. `Home` is an Area. `Panel-ready appliances constrain cabinet depth` is a Resource, and so is `Kitchen paint colors`. Hesitate more than five seconds and it goes in Resources.
+
+### Inside Super Productivity
+
+SP mirrors the live half of PARA and nothing else. Two kinds of project, and the kind decides the lifespan.
+
+| SP project | Mirrors | Ends |
+|---|---|---|
+| One per **Area** | `10 Areas/Home.md` | Never. The responsibility is permanent |
+| One per **active project** | `Projects/Powder Room.md` | At close-out. Completed, then archived (§10) |
+
+The list is therefore your Areas, which barely change, plus however many projects are actually running. Under ten of the first and a handful of the second is a list you can read at 7am, which is the only property that matters.
+
+**Area projects are what make law 1 work.** "Reseal the deck" is actionable, so it goes to SP and not into `Home.md`. It also belongs to no project and never will. Without a `Home` project in SP it has nowhere to land, and things with nowhere to land come back as a second inbox somewhere.
+
+**Names match exactly.** The SP project name is the Obsidian note title, character for character: `Home` and `Home.md`, `Powder Room` and `Projects/Powder Room.md`. That matching string is the entire integration (§11), so it is worth typing carefully once and never renaming casually. An Area project carries its Area note's title in the SP project notes for the same reason a project hub does (§10), and carries nothing else. An Area has no logistics that expire.
+
+**Tasks land in a project when they are routed, never before.** The nightly pass already decided where each item goes (§3), so nothing arrives in SP undecided. If your version ships an Inbox, it stays empty. Anything sitting in it at the weekly review was routed lazily, and it is the same failure as a full `00 Inbox`. The notebook captures and the daily note is the only digital fallback (§4). An SP inbox would be a second one.
+
+**Subtasks: one level, and only to break up a task you will finish in one sitting.** If a task needs a plan it is a project. If a project needs a plan, the plan is not in SP either, it is the hub's open questions (§10).
+
+**Dates only when the date is real.** A deadline, an appointment, a thing that must happen before another thing. Everything else stays in its project until you pull it into today. Scheduling work you merely intend to do turns the calendar into a backlog you have to re-schedule every morning, and law 6 is the rule about backlogs.
+
+**Tags: start with none.** The test §15 applies to the vault applies here too: a tag earns its place when a list you actually open needs a set that projects and dates cannot produce. Projects already answer "what is this for" and dates answer "when". A context tag like `@errand` earns its place the first time you are standing in a hardware store wanting that list, and not one day before.
+
+**Leave the rest switched off** until a review step needs what it produces. Time tracking, pomodoro, metrics, break reminders, issue-provider integrations. The worklog is the one feature the method leans on, and it fills itself (§11). Otherwise the rule is the one governing plugins: if a number does not appear in the health check, you do not need the feature that generates it (§13, §15).
+
+What SP never holds is a separate question, and §11 answers it.
 
 ### The fourth slot
 
@@ -114,7 +182,7 @@ The keystone. It matters more than the nightly pass, because this is where the s
 3. **Empty `00 Inbox`.** Route or delete. Nothing carries over twice.
 4. **Batch the external project-tool updates here.** Big projects move at weekly cadence anyway, and nightly logistics entry is where friction shows up first.
 5. **Look for a cluster of roughly ten notes on one theme.** If you find one, write the MOC (§8). If you do not, write nothing.
-6. **Review the SP project list against reality.** Close what is done, and check that every active SP project still has a live hub note.
+6. **Review the SP project list against reality.** Close what is done, and check that every SP project that is not an Area still has a live hub note (§2).
 7. **Check the health numbers** (§13).
 
 End state: Inbox empty, no orphan permanent notes from this week, SP list matches what you are actually doing.
@@ -439,6 +507,19 @@ SP has real note-taking features, so this question comes up every time you write
 | **Project notes** | Standing operational reference you need repeatedly while the project runs: account numbers, delivery window, gate code, **the hub note's title** | Dies with the project |
 | **Project bookmarks** | Links, files, commands that genuinely have addresses: the supplier's site, a spec sheet, a delivery tracker | Dies with the project |
 
+#### What goes in a task description
+
+The row above is the rule. This is the test: **put in whatever you would otherwise have to go and find while standing there at 7am, and nothing else.** The measurement you would re-measure, the number you would re-look-up, the constraint that rules an option out, the steps in the order they have to happen. Markdown and checklists render, so a task you can lose your place in gets a checklist.
+
+> *Example:* "Order the wall-hung carrier" holds the rough opening, the model number, and *"carrier bolts to framing before drywall"*. It does not hold why wall-hung won. That is a decision line in the hub and a claim in Resources.
+
+There is no template for this and there should not be. A task description's shape changes with every task and the text dies tomorrow, so a form around it is paid for every time and recovered never (§8).
+
+Two things it never holds:
+
+- **Anything after the word "because."** That sentence is reasoning. It will outlive the task, so it fails the survival test above. The decision plus one line of why goes to the hub, the reasoning goes to Resources.
+- **A link into the vault.** What crosses back into SP is a name, never an address (law 2). If the task genuinely needs the note, the hub's title is already in the project notes and you retype it into the switcher (§9).
+
 **The bridge runs on names, not links.** SP project notes hold the hub's title, the hub's frontmatter holds `sp-project`, and the two strings match. Name both after the project and there is nothing to remember. A shared name also survives what a URL does not. A vault rename, a move to a phone, an export and re-import, or replacing SP itself.
 
 **What never goes in SP:** reasoning, tradeoffs, why you chose X over Y, anything you would want to find in three years for a reason different from why you wrote it.
@@ -478,7 +559,8 @@ Run this at the weekly review. Numbers, not impressions.
 | Permanent notes this week | 3 to 15 | Above: transcribing. Below and falling for weeks: the nightly pass has stopped. Reference notes do not count toward this. |
 | Orphan permanent notes from this week | 0 | Connect or cut, now. Unlinked reference is not an orphan (§7). |
 | Areas | Under 10 | Something in there is a Resource or a finished responsibility. |
-| Active hubs | Matches SP projects | Close the drift in either direction. |
+| Active hubs | One per SP project that is not an Area | Close the drift in either direction (§2). |
+| SP projects | Your Areas, plus what is running | A project nobody has touched in a month is finished or was never a project. |
 | Nightly checkbox ticked | 5+ nights | Three missed nights in a row is the failure pattern, not a bad week. |
 | Days since last system change | 30+ | See §15. Does not apply before day 30. |
 
@@ -556,37 +638,7 @@ Templates/
 _attachments/
 ```
 
-**`00 Inbox`**. Only for things you genuinely cannot route yet. Near-empty, emptied every weekly review.
-
-> *Example:* `Something about warranty transfer on appliances?` You know it matters. You do not yet know whether it is a task, a decision, or a principle. It sits here for a week, then gets routed or deleted.
-
-**`10 Areas`**. Ongoing responsibilities with no end date. **Keep it under ten.** Each is one note acting as a dashboard, written from the Area Dashboard template: current state, standing facts, open threads, links to the relevant projects and MOCs.
-
-> *Example:* `Home.md` holds the house's standing facts and open threads. Age of the roof, when the HVAC was last serviced, whether that unit is worth another service call or a replacement, links to `Kitchen Renovation` and the `Home Renovation MOC`. You will never finish "Home." That is what makes it an Area.
->
-> The someday fixes are not here. "Reseal the deck" is actionable, so it goes to SP like anything else (law 1). The Area note keeps the question you have not settled yet, which is the part SP has no place for.
->
-> Others: `Finances`, `Health`, `Work`. That is often the whole list.
-
-**`20 Resources`**. The bulk of the vault, and PARA's reference drawer: anything useful that is not a responsibility and not a project. Permanent notes, MOCs, explainers, literature notes, kept sources, raw reference, collections. Flat, no subfolders. §7 has the full list and the rules each kind follows.
-
-> *Example:* `Panel-ready appliances constrain cabinet depth.md` is a claim in your own words, linked to `Kitchen Renovation` and to `Slab moisture gates flooring choice`. You wrote it while picking a dishwasher. You will use it again on a different room, a different house, or when a friend asks.
->
-> Next to it sits `Kitchen paint colors.md`, which is four lines of brand, colour, and sheen. No claim, no links, and nothing wrong with it. You will open it in six years holding a chipped cabinet door.
-
-**`30 Archive`**. Finished projects, retired Areas, anything inert. Nothing is deleted, it is out of sight.
-
-**`Daily`**. One note per day. The digital capture fallback plus the working log.
-
-It is also the vault's only chronology. Anything that happened gets one dated line under *Log*, linked to the hub or Area it belongs to. That is what lets every other note in the vault stay in the present tense.
-
-> *Example:* `2026-08-12.md` holds "plumber says the stack is cast iron," "call Dana back," and a half-formed thought about sequencing. By tomorrow one is a task in SP, one is context that stays here, and one may have graduated into Resources.
-
-**`Projects`**. One hub note per *active* project.
-
-**`_attachments`**. Sketch photos, PDFs, images. The underscore sorts it out of the way.
-
-**Areas versus Resources is the fuzziest boundary in PARA, and it does not repay deliberation.** Areas are responsibilities you maintain. Resources are things you know about or keep. `Home` is an Area. `Panel-ready appliances constrain cabinet depth` is a Resource, and so is `Kitchen paint colors`. Hesitate more than five seconds and it goes in Resources.
+Create them empty and do not add a ninth. §2 says what each one is for, and §7 covers the one with rules inside it.
 
 ### Settings to change immediately
 
@@ -724,7 +776,7 @@ The event and the state are two items, not one, so law 1 holds. Same split as a 
 
 ## Appendix B: The first two weeks
 
-- **Days 1–2:** folders, templates, settings. Stop. Do not install anything.
+- **Days 1–2:** folders, templates, settings, and one SP project per Area (§2). Stop. Do not install anything, and do not add an SP project for a project you have not started.
 - **Days 3–14:** notebook all day, nightly pass every night. Write permanent notes only when a claim is obvious.
 - **Deliberately under-graduate.** The predictable failure is fifteen permanent notes a day for two weeks, then none forever. If you are producing that many, you are transcribing.
 - **Do not build MOCs.** They come from clusters that already exist, not from a plan (§8).
@@ -736,6 +788,8 @@ The event and the state are two items, not one, so law 1 holds. Same split as a 
 ## Appendix C: Quick reference
 
 **Routing:** actionable → SP. Logistics → project tool or hub. Reusable idea → Resources, claim-titled and linked. Something to look up later → Resources, plain title, unlinked is fine. Context → daily note. Nothing → cross it out.
+
+**SP shape:** one project per Area, one per active project, names identical to the notes. No inbox, no tags until a list needs one.
 
 **Nightly (5–10 min):** starred pages → route → write and link → cross out → tick the box.
 
