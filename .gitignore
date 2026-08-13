@@ -1,6 +1,6 @@
 # Obsidian UI state, changes constantly, carries no vault content
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
 
 # Obsidian's own trash
 .trash/
