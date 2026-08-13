@@ -1,12 +1,12 @@
 # Iara
 
-Iara (Inbox, Area, Resource, Archive) is an organizational scheme based on PARA, with the Projects folder hollowed out: projects live in the task manager, and the vault keeps one hub note for each.
+Iara (Inbox, Areas, Resources, Archive) is an organizational scheme based on PARA, with the Projects folder hollowed out: projects live in the task manager, and the vault keeps one hub note for each.
 
 Iara has three components:
 
 - A pocket notebook for capture.
 - [Super Productivity](https://github.com/johannesjo/super-productivity) for anything actionable.
-- The Obsidian vault for reasoning and reference.
+- [Obsidian.md](https://obsidian.md/) for reasoning and reference.
 
 And nine rules:
 
@@ -20,11 +20,11 @@ And nine rules:
 8. The weekly review happens even when the week was thin.
 9. Change Iara at most once a month, and write down why.
 
-Everything else is procedure, and it is in [Iara Handbook.md](Iara%20Handbook.md). Running it costs five to ten minutes at the end of the day and thirty minutes once a week.
+Everything else is procedure, and it is in [Iara Handbook.md](Iara%20Handbook.md). The process takes five to ten minutes at the end of the day and thirty minutes once a week.
 
 ## Getting started
 
-Version the vault. Section 14 of the handbook asks for it, and git gives you the history and the backup.
+Version the vault. Section 14 of the handbook recommends it and git gives you history and backups.
 
 The setup is one working directory with two remotes: this repository as a read-only source of method updates, and your own private repository for your notes.
 
