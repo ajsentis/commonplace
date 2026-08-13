@@ -2,7 +2,7 @@
 
 **Version 1.0, 2026-08-12**
 
-Iara (Inbox, Area, Resource, Archive) is an organizational scheme based on PARA, but with a hollowed-out Projects folder.
+Iara (Inbox, Area, Resource, Archive) is an organizational scheme based on PARA, with the Projects folder hollowed out: projects live in the task manager, and the vault keeps one hub note for each.
 
 Iara has three components:
 
