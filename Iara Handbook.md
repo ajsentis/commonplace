@@ -66,7 +66,7 @@ The index numbers hold the folders in order, most urgent to most inert. Nothing 
 
 **`Daily` is the vault's only chronology.** One dated line under *Log* per thing that happened, linked to what it belongs to. That is what lets every other note stay in the present tense, and what makes overwriting an Area note safe.
 
-**Areas versus Resources:** Areas are responsibilities you maintain; Resources are things you know about or keep, where a claim like `Panel-ready appliances constrain cabinet depth` sits flat next to a four-line `Kitchen paint colors`. If you're unsure where it should be, it probably belongs in `20 Resources`.
+**Areas versus Resources:** Areas are responsibilities you maintain; Resources are things you know about or keep, where a claim like `Panel-ready appliances constrain cabinet depth` sits flat next to a four-line `Kitchen paint colors`. If you are unsure where it should be, it probably belongs in `20 Resources`.
 
 ### Inside Super Productivity
 
@@ -278,7 +278,7 @@ If everything lands in one group, you have a permanent note rather than a MOC. W
 >
 > **Fixtures set the room, not the reverse.** `Panel-ready appliances constrain cabinet depth`: a 1.5in spec decided a walkway.
 >
-> **Open threads.** Does the upstream rule hold for anything that is not structural? Nothing here yet about scheduling trades against each other. The substrate group is close to ten notes, and splits if it gets there.
+> **Open threads.** Does the upstream rule hold for anything that is not structural? Nothing here yet about scheduling trades against each other. The substrate group is at five and growing fastest of the three, and at ten it splits.
 
 Six notes, three groups, and one thing learned that none of the six says on its own. That last part is the whole justification for the format.
 
@@ -329,7 +329,7 @@ One sitting, or the project stays half-closed for months.
 
 ### Worked example: the powder room
 
-Three fixtures, a two-week schedule, one contractor. SP project `Powder Room`, hub note `Projects/Powder Room.md`, frontmatter `sp-project: Powder Room`, `started: 2026-09-14`. The SP project notes hold one string: `Powder Room`.
+Three fixtures, a two-week schedule, one contractor. SP project `Powder Room`, hub note `Projects/Powder Room.md`, frontmatter `sp-project: Powder Room`, `started: 2026-08-03`. The SP project notes hold one string: `Powder Room`.
 
 `external:` stays blank on purpose: one vendor, about nine decisions. If you find yourself wondering whether a project needs a fourth-slot tool, it does not.
 
@@ -624,31 +624,28 @@ An Area note is the one place in the vault where old text gets overwritten, and 
 
 ## Appendix D: Choosing a tool
 
-An example that crosses sections instead of sitting inside one. The case is a household budget system, and the shape is general: you need a tool for some part of your life, you do not know which one, and the choosing produces text that has to be routed like everything else.
+SP project `Budget System`, hub note `Projects/Budget System.md`, frontmatter `sp-project: Budget System`, `started: 2026-05-04`. The kitchen had closed four days earlier, over its estimate by an amount nobody could place in time. That is what turned a vague intention into a project.
 
-**The instinct is close and drops one piece.** Research it in Resources, put the setup in SP, then record the answer in the Area note. Three correct destinations and no record of the decision. §3 splits a decision in two: the choice with one line of why goes on the record, the reasoning goes to a note linked from it. With no project and no project tool there is no record, because an Area note has *Standing facts* and not *Decisions & reasoning*.
+It looked like one task. Choosing needed an evening of reading first, and that is the tell. What you settle in a single sitting does not send you off to compare anything. So the hub opened before the research rather than after, and *Open questions* held one line, `Which system?`, for as long as that stayed true. A hub written after the decision has nowhere to put it.
 
-**So it is a project, and the research is the tell.** Anything you can settle in one task does not need a survey first. Choosing a system, importing history, setting categories, and running a trial month is a project the size of the powder room, and the hub costs one file. Open it before the research rather than after (§10): SP project `Budget System`, hub `Projects/Budget System.md`, `external:` blank, and *Open questions* holding "which system" while that is still an open question. The hub catches the decision, so it has to exist before the decision does.
+`external:` stays blank, and not because the project was small. A fourth-slot tool comes down when the project ends (§2). This one outlives the project that chose it, the way a bank account does, so it is ordinary infrastructure for a domain and the teardown rule never applies to it.
 
-Then the traffic sorts itself.
+Three candidates went into `Household budget system options`: a spreadsheet, YNAB, and Actual Budget. Each got a paragraph on what it does, what it costs, and whether the data comes back out. §14 settled it. Actual Budget keeps its ledger as files on disk, so the backup that already carries the vault carries the budget too. The rest of the comparison sits in that note and has not mattered since.
 
-| What | Where |
-|---|---|
-| What each candidate does, what it costs, whether it exports | `Household budget system options`, reference, titled for lookup and unlinked (§7) |
-| The choice and one line of why | Hub, *Decisions & reasoning*, citing the options note |
-| "Import the 2025 statements", "Set the category list" | SP tasks in `Budget System` |
-| The login, the import format that finally worked | SP project notes. Dies with the setup |
-| Whatever a month of use teaches, if it changes a decision | Resources, claim-titled and linked (§7) |
-| What you settled on and where it exports to | `Finances.md`, *Standing facts*, at close-out |
+**Six weeks of traffic** sort themselves by the routing table. One tool, seven kinds of text, and each kind has one address.
 
-**Keep the options note a list.** It carries a lookup title, so writing "and this is why we picked it" into it makes reference carry your thinking, which is the one hybrid §7 exists to prevent. The commentary leaves for a note of its own, the same as any collection. Date it: a comparison of products goes stale without ever becoming wrong, which is not a failure the yearly read catches (§6).
+| When | What | Where |
+|---|---|---|
+| Week 1 | What each candidate does, costs, and exports | `Household budget system options`, reference, titled for lookup and unlinked (§7) |
+| Week 1, once | *"Actual Budget. The only one whose data survives the company."* | Hub, *Decisions & reasoning* |
+| Week 2, once | The server address, and the date format the bank's CSV wants | SP project notes, needed repeatedly while the setup runs |
+| Weeks 2–5 | "Import the 2025 statements", "Set the category list", "Reconcile May" | SP tasks, dated only the one with a real deadline |
+| Week 3 | "Reconciled 2025, two transfers double-counted and fixed by hand" | Daily note. Context, not a principle |
+| Week 6, once it generalized | `Project spending needs its own category or it hides in the year` | Resources, linked to `Late-discovered dependencies cost more than slow tasks` |
+| Close-out | What runs, and where it backs up | `Finances.md`, under *Standing facts* |
 
-**Make the export a column, not a discovery** (§14). A budget tool accumulates years of data you cannot re-enter, so whether you can get it out is a selection criterion. Finding out at the point you want to leave is finding out too late.
+**The hub existed for one sentence:** the choice, and the reason for it. That alone justifies opening one. An Area note holds *Standing facts* and *Open threads*, so a decision taken with no project running has nowhere to land. The reason you had in May is gone by September. What replaces it a year later is the same survey, run again.
 
-**It is not a fourth slot.** A fourth slot is scaffolding for one project and comes down after (§2). This is permanent infrastructure for a domain, like a bank account, so the exit rule does not apply and the ordinary boundaries do: transactions and categories, nothing actionable, no reasoning. Every budget tool ships goals and reminders, and every one of those is SP's job.
+The claim in week six is the other thing worth watching. It arrived after a month of use. It is about money rather than schedules, and it still linked cleanly into a claim the kitchen produced about lateness. Nobody planned that link. Rule 5 asks for one before you close the note, and asking is what finds it.
 
-**Do not pre-write the claim.** You have not used the thing yet. If one comes it arrives after a month, and it will not be about the tool.
-
-**Closing,** the day the trial month ends: `status: complete` and the end date; the hub to `30 Archive`; the SP project completed; one line into `Finances.md` under *Standing facts* naming what you use and where it exports to. The options note stays in Resources, and it is the part you will actually reopen — in two years, when the tool has started to annoy you and you are about to redo the survey you already did.
-
-This assumes `10 Areas/Finances.md` and an SP project named `Finances` exist already (§2). Without the Area project, "review the category list" is actionable and belongs to no project, so it has nowhere to land.
+**Closing,** the day the first full month reconciled: `status: complete` and `ended: 2026-06-15`; `Budget System.md` to `30 Archive`; the SP project completed; one line into `Finances.md` under *Standing facts* naming what runs and where it backs up. The claim stays in `20 Resources`. So does the options note, dated, and that note is the only part anyone reopens: two years on, when the tool has started to grate and somebody is about to redo the survey from scratch.

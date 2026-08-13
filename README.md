@@ -66,6 +66,6 @@ Then configure Obsidian. Appendix A has the settings, the core plugins, and the 
 
 ## What ships with it
 
-A worked example, and none of it is yours. `10 Areas/Home.md` is an Area dashboard. `Projects/Powder Room.md` is a hub for a project still running, and `30 Archive/Kitchen Renovation.md` is the same thing after close-out. `20 Resources` holds what those projects produced: six claim-titled permanent notes, the MOC that groups them, and the five kinds of reference named in section 7 — an explainer, a literature note, two kept sources, a raw list, and a collection.
+A worked example, and none of it is yours. `10 Areas` has two dashboards, `Home.md` and `Finances.md`. `Projects/Powder Room.md` is a hub for a project still running, and `30 Archive` holds two that closed, `Kitchen Renovation.md` and `Budget System.md`. `20 Resources` holds what they produced: seven claim-titled permanent notes, the MOC that groups six of them, and the five kinds of reference named in section 7 — an explainer, a literature note, two kept sources, a raw list, and two collections.
 
 Read them for the shapes, then delete the lot and capture your own.

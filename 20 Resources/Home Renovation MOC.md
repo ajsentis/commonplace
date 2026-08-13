@@ -20,4 +20,4 @@ Reference for this group: [[How radiant floor heating works]] explains why the s
 
 - Does the upstream rule hold for anything that is not structural? Every case here is framing, slab, or drywall.
 - Nothing here yet about scheduling trades against each other, which was the actual source of delay in the kitchen.
-- The substrate group is close to ten notes. If it reaches that, it splits and this note keeps one line and a link.
+- The substrate group is at five and growing fastest of the three. At ten it splits, and this note keeps one line and a link.
