@@ -507,6 +507,19 @@ SP has real note-taking features, so this question comes up every time you write
 | **Project notes** | Standing operational reference you need repeatedly while the project runs: account numbers, delivery window, gate code, **the hub note's title** | Dies with the project |
 | **Project bookmarks** | Links, files, commands that genuinely have addresses: the supplier's site, a spec sheet, a delivery tracker | Dies with the project |
 
+#### What goes in a task description
+
+The row above is the rule. This is the test: **put in whatever you would otherwise have to go and find while standing there at 7am, and nothing else.** The measurement you would re-measure, the number you would re-look-up, the constraint that rules an option out, the steps in the order they have to happen. Markdown and checklists render, so a task you can lose your place in gets a checklist.
+
+> *Example:* "Order the wall-hung carrier" holds the rough opening, the model number, and *"carrier bolts to framing before drywall"*. It does not hold why wall-hung won. That is a decision line in the hub and a claim in Resources.
+
+There is no template for this and there should not be. A task description's shape changes with every task and the text dies tomorrow, so a form around it is paid for every time and recovered never (§8).
+
+Two things it never holds:
+
+- **Anything after the word "because."** That sentence is reasoning. It will outlive the task, so it fails the survival test above. The decision plus one line of why goes to the hub, the reasoning goes to Resources.
+- **A link into the vault.** What crosses back into SP is a name, never an address (law 2). If the task genuinely needs the note, the hub's title is already in the project notes and you retype it into the switcher (§9).
+
 **The bridge runs on names, not links.** SP project notes hold the hub's title, the hub's frontmatter holds `sp-project`, and the two strings match. Name both after the project and there is nothing to remember. A shared name also survives what a URL does not. A vault rename, a move to a phone, an export and re-import, or replacing SP itself.
 
 **What never goes in SP:** reasoning, tradeoffs, why you chose X over Y, anything you would want to find in three years for a reason different from why you wrote it.
