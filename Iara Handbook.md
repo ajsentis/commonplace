@@ -4,7 +4,7 @@
 
 Iara is a personal knowledge system with three components. A pocket notebook captures, Super Productivity holds anything actionable, and an Obsidian vault holds reasoning and reference. One idea governs it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive. This handbook is the operating manual. It holds the rules, the daily and weekly procedures, and the maintenance cycles that keep the system from rotting. Setup is in Appendix A, and you need it once.
 
-If you read nothing else, read §1 through §3: the laws, the folders they govern, and the routing that fills them. The rest is procedure you can look up.
+If you read nothing else, read §1 through §3: the laws, the containers they govern, and the routing that fills them. The rest is procedure you can look up.
 
 ---
 
@@ -24,7 +24,7 @@ Everything in Iara derives from these. When a rule further down seems to conflic
 
 ---
 
-## 2. The components and the folders
+## 2. The components and their structure
 
 Three permanent components, each with one job, plus an optional fourth slot for heavyweight projects. The system works only if the boundaries hold.
 
@@ -77,6 +77,33 @@ The numbers hold the PARA four in order in the file tree, and the order runs fro
 > *Example:* `2026-08-12.md` holds "plumber says the stack is cast iron," "call Dana back," and a half-formed thought about sequencing. By tomorrow one is a task in SP, one is context that stays here, and one may have graduated into Resources.
 
 **Areas versus Resources is the fuzziest boundary in PARA, and it does not repay deliberation.** Areas are responsibilities you maintain. Resources are things you know about or keep. `Home` is an Area. `Panel-ready appliances constrain cabinet depth` is a Resource, and so is `Kitchen paint colors`. Hesitate more than five seconds and it goes in Resources.
+
+### Inside Super Productivity
+
+SP mirrors the live half of PARA and nothing else. Two kinds of project, and the kind decides the lifespan.
+
+| SP project | Mirrors | Ends |
+|---|---|---|
+| One per **Area** | `10 Areas/Home.md` | Never. The responsibility is permanent |
+| One per **active project** | `Projects/Powder Room.md` | At close-out. Completed, then archived (§10) |
+
+The list is therefore your Areas, which barely change, plus however many projects are actually running. Under ten of the first and a handful of the second is a list you can read at 7am, which is the only property that matters.
+
+**Area projects are what make law 1 work.** "Reseal the deck" is actionable, so it goes to SP and not into `Home.md`. It also belongs to no project and never will. Without a `Home` project in SP it has nowhere to land, and things with nowhere to land come back as a second inbox somewhere.
+
+**Names match exactly.** The SP project name is the Obsidian note title, character for character: `Home` and `Home.md`, `Powder Room` and `Projects/Powder Room.md`. That matching string is the entire integration (§11), so it is worth typing carefully once and never renaming casually. An Area project carries its Area note's title in the SP project notes for the same reason a project hub does (§10), and carries nothing else. An Area has no logistics that expire.
+
+**Tasks land in a project when they are routed, never before.** The nightly pass already decided where each item goes (§3), so nothing arrives in SP undecided. If your version ships an Inbox, it stays empty. Anything sitting in it at the weekly review was routed lazily, and it is the same failure as a full `00 Inbox`. The notebook captures and the daily note is the only digital fallback (§4). An SP inbox would be a second one.
+
+**Subtasks: one level, and only to break up a task you will finish in one sitting.** If a task needs a plan it is a project. If a project needs a plan, the plan is not in SP either, it is the hub's open questions (§10).
+
+**Dates only when the date is real.** A deadline, an appointment, a thing that must happen before another thing. Everything else stays in its project until you pull it into today. Scheduling work you merely intend to do turns the calendar into a backlog you have to re-schedule every morning, and law 6 is the rule about backlogs.
+
+**Tags: start with none.** The test §15 applies to the vault applies here too: a tag earns its place when a list you actually open needs a set that projects and dates cannot produce. Projects already answer "what is this for" and dates answer "when". A context tag like `@errand` earns its place the first time you are standing in a hardware store wanting that list, and not one day before.
+
+**Leave the rest switched off** until a review step needs what it produces. Time tracking, pomodoro, metrics, break reminders, issue-provider integrations. The worklog is the one feature the method leans on, and it fills itself (§11). Otherwise the rule is the one governing plugins: if a number does not appear in the health check, you do not need the feature that generates it (§13, §15).
+
+What SP never holds is a separate question, and §11 answers it.
 
 ### The fourth slot
 
@@ -155,7 +182,7 @@ The keystone. It matters more than the nightly pass, because this is where the s
 3. **Empty `00 Inbox`.** Route or delete. Nothing carries over twice.
 4. **Batch the external project-tool updates here.** Big projects move at weekly cadence anyway, and nightly logistics entry is where friction shows up first.
 5. **Look for a cluster of roughly ten notes on one theme.** If you find one, write the MOC (§8). If you do not, write nothing.
-6. **Review the SP project list against reality.** Close what is done, and check that every active SP project still has a live hub note.
+6. **Review the SP project list against reality.** Close what is done, and check that every SP project that is not an Area still has a live hub note (§2).
 7. **Check the health numbers** (§13).
 
 End state: Inbox empty, no orphan permanent notes from this week, SP list matches what you are actually doing.
@@ -519,7 +546,8 @@ Run this at the weekly review. Numbers, not impressions.
 | Permanent notes this week | 3 to 15 | Above: transcribing. Below and falling for weeks: the nightly pass has stopped. Reference notes do not count toward this. |
 | Orphan permanent notes from this week | 0 | Connect or cut, now. Unlinked reference is not an orphan (§7). |
 | Areas | Under 10 | Something in there is a Resource or a finished responsibility. |
-| Active hubs | Matches SP projects | Close the drift in either direction. |
+| Active hubs | One per SP project that is not an Area | Close the drift in either direction (§2). |
+| SP projects | Your Areas, plus what is running | A project nobody has touched in a month is finished or was never a project. |
 | Nightly checkbox ticked | 5+ nights | Three missed nights in a row is the failure pattern, not a bad week. |
 | Days since last system change | 30+ | See §15. Does not apply before day 30. |
 
@@ -735,7 +763,7 @@ The event and the state are two items, not one, so law 1 holds. Same split as a 
 
 ## Appendix B: The first two weeks
 
-- **Days 1–2:** folders, templates, settings. Stop. Do not install anything.
+- **Days 1–2:** folders, templates, settings, and one SP project per Area (§2). Stop. Do not install anything, and do not add an SP project for a project you have not started.
 - **Days 3–14:** notebook all day, nightly pass every night. Write permanent notes only when a claim is obvious.
 - **Deliberately under-graduate.** The predictable failure is fifteen permanent notes a day for two weeks, then none forever. If you are producing that many, you are transcribing.
 - **Do not build MOCs.** They come from clusters that already exist, not from a plan (§8).
@@ -747,6 +775,8 @@ The event and the state are two items, not one, so law 1 holds. Same split as a 
 ## Appendix C: Quick reference
 
 **Routing:** actionable → SP. Logistics → project tool or hub. Reusable idea → Resources, claim-titled and linked. Something to look up later → Resources, plain title, unlinked is fine. Context → daily note. Nothing → cross it out.
+
+**SP shape:** one project per Area, one per active project, names identical to the notes. No inbox, no tags until a list needs one.
 
 **Nightly (5–10 min):** starred pages → route → write and link → cross out → tick the box.
 
