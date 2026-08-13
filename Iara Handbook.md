@@ -6,9 +6,9 @@ Iara (Inbox, Area, Resource, Archive) is an organizational scheme based on PARA,
 
 Iara has three components:
 
-- A pocket notebook captures.
-- Super Productivity holds anything actionable.
-- The Obsidian vault holds reasoning and reference.
+- A pocket notebook for capture.
+- Super Productivity for anything actionable.
+- The Obsidian vault for reasoning and reference.
 
 One idea governs all of it: every captured item gets exactly one destination, and the destination follows from how long the item has to survive.
 

@@ -1,20 +1,26 @@
 # Iara
 
-A personal knowledge system. A pocket notebook captures, Super Productivity holds anything actionable, and this Obsidian vault holds reasoning and reference.
+Iara (Inbox, Area, Resource, Archive) is an organizational scheme based on PARA, with the Projects folder hollowed out: projects live in the task manager, and the vault keeps one hub note for each.
 
-The whole rulebook:
+Iara has three components:
+
+- A pocket notebook for capture.
+- [Super Productivity](https://github.com/johannesjo/super-productivity) for anything actionable.
+- The Obsidian vault for reasoning and reference.
+
+And nine rules:
 
 1. One destination per captured item.
-2. Links point outward. This vault references SP projects and external URLs.
+2. Links point outward. This vault references SP projects and external URLs, and what travels back is a name, never content.
 3. Reasoning lives in the vault.
 4. If the text dies with the task, it is not a permanent note.
-5. A permanent note gets at least one link to an existing note before you close it.
+5. A permanent note gets at least one link to an existing note before you close it. Reference notes are exempt.
 6. Never transcribe a backlog.
 7. Resources stays flat. Structure comes from links rather than folders.
 8. The weekly review happens even when the week was thin.
 9. Change Iara at most once a month, and write down why.
 
-Everything else is procedure, and it is in [Iara Handbook.md](Iara%20Handbook.md), currently version 1.0.
+Everything else is procedure, and it is in [Iara Handbook.md](Iara%20Handbook.md). Running it costs five to ten minutes at the end of the day and thirty minutes once a week.
 
 ## Getting started
 
@@ -47,8 +53,6 @@ git push -u origin main
 
 Keep that repository private. It holds everything you think about.
 
-The vault ships with a worked example, and none of it is yours. `10 Areas/Home.md` is an Area dashboard. `Projects/Powder Room.md` is a hub for a project still running, and `30 Archive/Kitchen Renovation.md` is the same thing after close-out. `20 Resources` holds what those projects produced: six claim-titled permanent notes, the MOC that groups them, and one of each kind of reference — an explainer, a literature note, kept sources, a raw list, and a collection. Read them for the shapes, then delete the lot and capture your own (section 7).
-
 When the method changes, pull it in:
 
 ```bash
@@ -59,3 +63,9 @@ git merge template/main
 A conflict in `Iara Handbook.md` means you edited your copy of a rule that also moved upstream. That is what the merge is for: you see the change before you accept it.
 
 Then configure Obsidian. Appendix A has the settings, the core plugins, and the folders.
+
+## What ships with it
+
+A worked example, and none of it is yours. `10 Areas/Home.md` is an Area dashboard. `Projects/Powder Room.md` is a hub for a project still running, and `30 Archive/Kitchen Renovation.md` is the same thing after close-out. `20 Resources` holds what those projects produced: six claim-titled permanent notes, the MOC that groups them, and the five kinds of reference named in section 7 — an explainer, a literature note, two kept sources, a raw list, and a collection.
+
+Read them for the shapes, then delete the lot and capture your own.
