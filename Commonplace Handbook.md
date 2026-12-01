@@ -1,0 +1,164 @@
+# The Commonplace Handbook
+
+**Version 2.0, 2026-12-01**
+
+Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture and Super Productivity (SP) for recurring chores. The name comes from the commonplace book: a personal record of facts, recipes, and how-tos kept for looking up later.
+
+Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iara, is in git history.
+
+---
+
+## 1. Rules
+
+1. **Capture goes to the notebook or `00 Inbox`.** Nowhere else.
+2. **Every fact lives in one note.** Everywhere else links to it. Two copies of an IP address will eventually disagree.
+3. **Title a note with the words you will search for.**
+4. **To-dos live in the note they belong to.** Recurring chores live in SP.
+5. **Resources stays flat.** Grouping comes from the `area:` property and links, not folders.
+6. **Weekly review, Sunday evening.** SP reminds you.
+
+---
+
+## 2. Components
+
+| Component | Holds |
+|---|---|
+| **Pocket notebook** | Anything, captured away from a screen |
+| **Obsidian** | Everything kept: projects, areas, reference, to-dos |
+| **Super Productivity** | Recurring chores, including the weekly review |
+
+When the notebook is not on you, create a note in Obsidian. It lands in `00 Inbox`.
+
+---
+
+## 3. Folders
+
+| Folder | Holds |
+|---|---|
+| `00 Inbox` | Unprocessed captures. The default location for new notes. Emptied weekly |
+| `10 Projects` | One folder per active project |
+| `20 Areas` | One note per ongoing responsibility: `Home`, `Homelab`, `Finances`, `Kids` |
+| `30 Resources` | Everything else worth keeping. Flat |
+| `40 Archive` | Finished projects and retired Areas |
+| `Templates` | `Area`, `Project`, `Note` |
+| `_attachments` | Images, PDFs, scans |
+
+**Where does it go?** If it has an end, it is a project. If you maintain it indefinitely, it is an Area. Otherwise it goes in Resources.
+
+---
+
+## 4. Notes
+
+### Area notes
+
+One note per responsibility, from the `Area` template. It holds the present, not a history, so overwrite lines when they change.
+
+| Section | Holds |
+|---|---|
+| **Overview** | Facts and current state: inventory tables, people, numbers, specs. Put a date next to anything you need to know when it was last done: `Furnace filter: 16x25x1, every 90 days, last done 2026-11-02` |
+| **Processes** | Maintenance steps, recipes, how-tos. A short one goes inline. One longer than a screen becomes its own note in Resources, with `area:` set to this Area |
+| **Open Items** | Checkboxes, or a link to a long-running to-do note |
+| **Notes** | A built-in list of every note that links to this Area. Nothing to maintain |
+
+### Projects
+
+A project is a folder: `10 Projects/Powder Room/`, with a main note `Powder Room.md` from the `Project` template. Other notes for the project go in the same folder.
+
+| Section | Holds |
+|---|---|
+| **Overview** | The goal, and what "done" means |
+| **To-dos** | Checkboxes |
+| **Decisions** | Each decision with one line of why |
+| **Notes** | A built-in list of every other note in the project folder |
+
+Set `area:` on the main note to the Area it serves, for example `[[Home]]`, so the project appears in that Area's Notes list.
+
+**Closing a project:** move the folder to `40 Archive`. Before that, move anything still useful out of it: a fact into the Area note, or a note into Resources.
+
+### Resources
+
+Everything else worth keeping: reference, research, recipes, explainers, lists, manuals. There are no note types.
+
+1. Title it with the words you will search for.
+2. Set `area:` if it belongs to an Area. This is the one property worth filling in, and it is what makes the note appear on that Area's page.
+3. Link to another note when the connection is obvious. Links are encouraged, not required.
+4. Keep a link to a web source, not a copy. Copy only what must survive, such as a manual or a warranty, as a PDF in `_attachments` embedded in a note.
+
+### MOCs (optional)
+
+A Map of Content groups related notes and says in one sentence why each group belongs together. Write one when a topic in Resources reaches about ten notes and the Area's Notes list is no longer enough. Title it `<Topic> MOC`. An AI assistant can draft one from the notes. Check that each group's sentence says something the list of titles does not.
+
+---
+
+## 5. Weekly review: 10 minutes, Sunday evening
+
+A recurring SP task, `Commonplace weekly review`, is the trigger. Process the inbox at any other time too. Sunday is only the minimum.
+
+1. **Empty the inbox.** That means every notebook page since the last review, plus `00 Inbox`. Each item becomes one of these:
+   1. a to-do in a project or Area note,
+   2. a line in an Area note,
+   3. a note in Resources or a project folder, with `area:` set,
+   4. or nothing. Cross it out or delete it.
+2. **Walk the projects.** Tick or delete to-dos. Move finished project folders to `40 Archive`.
+3. **Scan each Area's Open Items.** Tick what is done and delete what is dead.
+
+---
+
+## 6. Finding things
+
+1. **Quick switcher** (`Cmd/Ctrl+O`): type the title.
+2. **Search** (`Cmd/Ctrl+Shift+F`): type a phrase. The `task-todo:` operator searches only unticked checkboxes, for example `task-todo:furnace`.
+3. **The Area note:** its Notes list shows everything attached to it.
+
+When a search fails for a note you know exists, rename the note to the words you searched for.
+
+---
+
+## 7. Super Productivity
+
+SP holds recurring chores and nothing else. Organize it however works. No name in SP needs to match the vault.
+
+When you tick a chore whose last-done date is tracked in an Area note, update the date there.
+
+---
+
+## 8. Changing Commonplace
+
+Change this handbook whenever something causes friction, and bump the version: minor for a tweak, major for a restructure. Keep it short. When a change adds a rule, look for one to remove.
+
+---
+
+## Appendix: Setup
+
+### Folders
+
+```
+00 Inbox/
+10 Projects/
+20 Areas/
+30 Resources/
+40 Archive/
+Templates/
+_attachments/
+```
+
+### Settings
+
+1. Files & Links, **Default location for new notes**: `00 Inbox`
+2. Files & Links, **Default location for new attachments**: `_attachments`
+3. Files & Links, **New link format**: shortest path
+4. Files & Links, **Automatically update internal links**: on
+5. Core plugin **Templates**, template folder: `Templates`
+
+### Core plugins
+
+1. **On:** Templates, Bases, Properties view, Backlinks, Quick switcher, Search, Command palette.
+2. **Off:** Daily notes.
+
+No community plugins are needed. Bases needs a current Obsidian version, on the phone too.
+
+### Templates
+
+1. **`Area`**: the four sections in §4, with the Notes list built in.
+2. **`Project`**: the `area:` property, the four sections in §4, with the Notes list built in.
+3. **`Note`**: only the `area:` property. Use it for anything in Resources.

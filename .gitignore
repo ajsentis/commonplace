@@ -1,12 +1,6 @@
-# Obsidian UI state, changes constantly, carries no vault content
-**/.obsidian/workspace.json
-**/.obsidian/workspace-mobile.json
-
-# Your own Obsidian config at the vault root. Machine-specific, and
-# leaving it untracked is what stops it colliding with the template's
-# copy the way the notes used to. The settings worth keeping are written
-# down in Appendix A, and iara-template/.obsidian is the reference copy.
-/.obsidian/
+# Obsidian config is machine-specific and stays untracked.
+# The settings worth keeping are listed in the handbook's Appendix.
+.obsidian/
 
 # Obsidian's own trash
 .trash/
