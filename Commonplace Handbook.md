@@ -1,8 +1,10 @@
-# The Iara Handbook
+# The Commonplace Handbook
 
 **Version 2.0, 2026-12-01**
 
-Iara (Inbox, Areas, Resources, Archive) is PARA in an Obsidian vault, with a pocket notebook for capture and Super Productivity (SP) for recurring chores. Version 2.0 is a rewrite. Version 1.0 is in git history.
+Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture and Super Productivity (SP) for recurring chores. The name comes from the commonplace book: a personal record of facts, recipes, and how-tos kept for looking up later.
+
+Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iara, is in git history.
 
 ---
 
@@ -90,7 +92,7 @@ A Map of Content groups related notes and says in one sentence why each group be
 
 ## 5. Weekly review: 10 minutes, Sunday evening
 
-A recurring SP task, `Iara weekly review`, is the trigger. Process the inbox at any other time too. Sunday is only the minimum.
+A recurring SP task, `Commonplace weekly review`, is the trigger. Process the inbox at any other time too. Sunday is only the minimum.
 
 1. **Empty the inbox.** That means every notebook page since the last review, plus `00 Inbox`. Each item becomes one of these:
    1. a to-do in a project or Area note,
@@ -120,7 +122,7 @@ When you tick a chore whose last-done date is tracked in an Area note, update th
 
 ---
 
-## 8. Changing Iara
+## 8. Changing Commonplace
 
 Change this handbook whenever something causes friction, and bump the version: minor for a tweak, major for a restructure. Keep it short. When a change adds a rule, look for one to remove.
 
