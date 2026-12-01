@@ -1,6 +1,6 @@
 # The Commonplace Handbook
 
-**Version 2.0, 2026-12-01**
+**Version 2.1, 2026-12-01**
 
 Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture and Super Productivity (SP) for recurring chores. The name comes from the commonplace book: a personal record of facts, recipes, and how-tos kept for looking up later.
 
@@ -16,6 +16,7 @@ Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iar
 4. **To-dos live in the note they belong to.** Recurring chores live in SP.
 5. **Resources stays flat.** Grouping comes from the `area:` property and links, not folders.
 6. **Weekly review, Sunday evening.** SP reminds you.
+7. **Sync is not backup.** Keep a copy that a deletion cannot reach: Time Machine, or a dated copy of the vault folder (Appendix).
 
 ---
 
@@ -141,6 +142,19 @@ Change this handbook whenever something causes friction, and bump the version: m
 Templates/
 _attachments/
 ```
+
+### Where the vault lives
+
+The vault syncs through iCloud. On a Mac it sits at `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/<VaultName>`, and Obsidian on the phone opens the same folder. In Finder, set the vault folder to **Keep Downloaded**, so no note becomes a cloud-only placeholder that search and other tools cannot read.
+
+### Backup
+
+iCloud copies a deletion or a corrupted file to every device, so it does not protect the vault (rule 7). Use one of these:
+
+1. **Time Machine.** It backs up only files stored on the Mac, so keep the folder downloaded. Once, open a backup and confirm the vault folder is in it.
+2. **A dated copy** of the vault folder, made at the first weekly review of each month and kept outside iCloud.
+
+Before any bulk change, such as a migration or a script run across the vault, make a dated copy first.
 
 ### Settings
 
