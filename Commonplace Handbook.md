@@ -41,7 +41,7 @@ When the notebook is not on you, create a note in Obsidian. It lands in `00 Inbo
 | `20 Areas` | One note per ongoing responsibility: `Home`, `Homelab`, `Finances`, `Kids` |
 | `30 Resources` | Everything else worth keeping. Flat |
 | `40 Archive` | Finished projects and retired Areas |
-| `Templates` | `Area`, `Project`, `Note` |
+| `Templates` | `Area`, `Project`, `Note`, `MOC` |
 | `_attachments` | Images, PDFs, scans |
 
 **Where does it go?** If it has an end, it is a project. If you maintain it indefinitely, it is an Area. Otherwise it goes in Resources.
@@ -92,13 +92,16 @@ Everything else worth keeping: reference, research, recipes, explainers, lists, 
 | An Area's Notes list | Set `area:` to that Area. Any link to the Area note does the same |
 | An Area's Active projects list | Make it a project's main note, in `10 Projects/<Name>/`, with `area:` set |
 | A project's Notes list | Put it in the project folder. No `area:` needed |
+| A MOC's Not yet grouped list | Add `Related: [[<Topic> MOC]]` to it. It leaves the list once the MOC links to it |
 | Nowhere but backlinks | Link to it. A plain link puts the note on no list |
 
 A project's working notes, such as option tables and comparisons, go in its folder without `area:`, so the Area page shows the project and not its clutter. Reference that will outlive the project goes in Resources with `area:` set, linking to the project if that helps.
 
 ### MOCs (optional)
 
-A Map of Content groups related notes and says in one sentence why each group belongs together. Write one when a topic in Resources reaches about ten notes and the Area's Notes list is no longer enough. Title it `<Topic> MOC`. An AI assistant can draft one from the notes. Check that each group's sentence says something the list of titles does not.
+A Map of Content groups related notes and says in one sentence why each group belongs together. Write one when a topic in Resources reaches about ten notes and the Area's Notes list is no longer enough. Title it `<Topic> MOC`, make it in Resources from the `MOC` template, and leave `area:` empty, since a topic can cut across Areas. An AI assistant can draft one from the notes. Check that each group's sentence says something the list of titles does not.
+
+To send a note to a MOC, add `Related: [[<Topic> MOC]]` to it. A note can link to more than one MOC. It appears in the MOC's built-in **Not yet grouped** list until you link it under a group, and then drops off.
 
 ---
 
@@ -113,6 +116,7 @@ A recurring SP task, `Commonplace weekly review`, is the trigger. Process the in
    4. or nothing. Cross it out or delete it.
 2. **Walk the projects.** Tick or delete to-dos. Move finished project folders to `40 Archive`.
 3. **Scan each Area's Open Items.** Tick what is done, delete what is dead, and start a project for any question that now has an end.
+4. **File each MOC's Not yet grouped notes** into a group.
 
 ---
 
@@ -187,3 +191,4 @@ No community plugins are needed. Bases needs a current Obsidian version, on the 
 1. **`Area`**: the four sections in §4, with the Active projects and Notes lists built in.
 2. **`Project`**: the `area:` property, the four sections in §4, with the Notes list built in.
 3. **`Note`**: only the `area:` property. Use it for anything in Resources.
+4. **`MOC`**: an intro line, a Groups section, and the Not yet grouped list built in.
