@@ -92,16 +92,16 @@ Everything else worth keeping: reference, research, recipes, explainers, lists, 
 | An Area's Notes list | Set `area:` to that Area. Any link to the Area note does the same |
 | An Area's Active projects list | Make it a project's main note, in `10 Projects/<Name>/`, with `area:` set |
 | A project's Notes list | Put it in the project folder. No `area:` needed |
-| A MOC's Not yet grouped list | Add `Related: [[<Topic> MOC]]` to it. It leaves the list once the MOC links to it |
+| A MOC's Not yet grouped list | Add `Related: [[_<Topic> MOC]]` to it. It leaves the list once the MOC links to it |
 | Nowhere but backlinks | Link to it. A plain link puts the note on no list |
 
 A project's working notes, such as option tables and comparisons, go in its folder without `area:`, so the Area page shows the project and not its clutter. Reference that will outlive the project goes in Resources with `area:` set, linking to the project if that helps.
 
 ### MOCs (optional)
 
-A Map of Content groups related notes and says in one sentence why each group belongs together. Write one when a topic in Resources reaches about ten notes and the Area's Notes list is no longer enough. Title it `<Topic> MOC`, make it in Resources from the `MOC` template, and leave `area:` empty, since a topic can cut across Areas. An AI assistant can draft one from the notes. Check that each group's sentence says something the list of titles does not.
+A Map of Content groups related notes and says in one sentence why each group belongs together. Write one when a topic in Resources reaches about ten notes and the Area's Notes list is no longer enough. Title it `_<Topic> MOC` (the underscore keeps MOCs at the top of Resources in the file tree), make it in Resources from the `MOC` template, and leave `area:` empty, since a topic can cut across Areas. An AI assistant can draft one from the notes. Check that each group's sentence says something the list of titles does not.
 
-To send a note to a MOC, add `Related: [[<Topic> MOC]]` to it. A note can link to more than one MOC. It appears in the MOC's built-in **Not yet grouped** list until you link it under a group, and then drops off.
+To send a note to a MOC, add `Related: [[_<Topic> MOC]]` to it. A note can link to more than one MOC. It appears in the MOC's built-in **Not yet grouped** list until you link it under a group, and then drops off.
 
 ---
 

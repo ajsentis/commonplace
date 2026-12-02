@@ -1,4 +1,4 @@
-One sentence on what this topic covers. To add a note here, put `Related: [[<Topic> MOC]]` in it; it shows up under **Not yet grouped** until it is filed in a group below.
+One sentence on what this topic covers. To add a note here, put `Related: [[_<Topic> MOC]]` in it; it shows up under **Not yet grouped** until it is filed in a group below.
 
 ## Groups
 
