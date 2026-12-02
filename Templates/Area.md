@@ -9,7 +9,7 @@
 ```base
 filters:
   and:
-    - file.inFolder("10 Projects")
+    - file.folder == "10 Projects/" + file.basename
     - file.hasLink(this.file)
 views:
   - type: table
@@ -23,7 +23,7 @@ filters:
   and:
     - file.hasLink(this.file)
     - not:
-        - file.inFolder("10 Projects")
+        - file.folder == "10 Projects/" + file.basename
 views:
   - type: table
     name: Linked notes
