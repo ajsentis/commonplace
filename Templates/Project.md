@@ -1,7 +1,10 @@
 ---
 area:
+started:
 ---
 ## Overview
+
+Done when:
 
 ## To-dos
 

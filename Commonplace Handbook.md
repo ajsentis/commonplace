@@ -1,6 +1,6 @@
 # The Commonplace Handbook
 
-**Version 2.1, 2026-12-01**
+**Version 2.0, 2026-12-01**
 
 Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture and Super Productivity (SP) for recurring chores. The name comes from the commonplace book: a personal record of facts, recipes, and how-tos kept for looking up later.
 
@@ -58,8 +58,8 @@ One note per responsibility, from the `Area` template. It holds the present, not
 |---|---|
 | **Overview** | Facts and current state: inventory tables, people, numbers, specs. Put a date next to anything you need to know when it was last done: `Furnace filter: 16x25x1, every 90 days, last done 2026-11-02` |
 | **Processes** | Maintenance steps, recipes, how-tos. A short one goes inline. One longer than a screen becomes its own note in Resources, with `area:` set to this Area |
-| **Open Items** | Checkboxes, or a link to a long-running to-do note |
-| **Notes** | A built-in list of every note that links to this Area. Nothing to maintain |
+| **Open Items** | Checkboxes for questions to investigate and one-off to-dos, then a built-in **Active projects** list of every project whose main note has `area:` set to this Area. When a question turns out to have an end, start a project and delete the question; the project appears in the list by itself |
+| **Notes** | A built-in list of every note that links to this Area, except active projects, which are listed under Open Items. Nothing to maintain |
 
 ### Projects
 
@@ -72,18 +72,29 @@ A project is a folder: `10 Projects/Powder Room/`, with a main note `Powder Room
 | **Decisions** | Each decision with one line of why |
 | **Notes** | A built-in list of every other note in the project folder |
 
-Set `area:` on the main note to the Area it serves, for example `[[Home]]`, so the project appears in that Area's Notes list.
+Set `area:` on the main note to the Area it serves, for example `[[Home]]`, so the project appears in that Area's Active projects list.
 
-**Closing a project:** move the folder to `40 Archive`. Before that, move anything still useful out of it: a fact into the Area note, or a note into Resources.
+**Closing a project:** move the folder to `40 Archive`, and it drops off the Area's Active projects list. Before that, move anything still useful out of it: a fact into the Area note, or a note into Resources.
 
 ### Resources
 
 Everything else worth keeping: reference, research, recipes, explainers, lists, manuals. There are no note types.
 
 1. Title it with the words you will search for.
-2. Set `area:` if it belongs to an Area. This is the one property worth filling in, and it is what makes the note appear on that Area's page.
+2. Set `area:` if it belongs to an Area. This is the one property worth filling in, and it is what makes the note appear on that Area's page. There are no tags: grouping comes from `area:` and folders, and finding comes from titles and search.
 3. Link to another note when the connection is obvious. Links are encouraged, not required.
 4. Keep a link to a web source, not a copy. Copy only what must survive, such as a manual or a warranty, as a PDF in `_attachments` embedded in a note.
+
+### Where a note shows up
+
+| To put a note on… | Do this |
+|---|---|
+| An Area's Notes list | Set `area:` to that Area. Any link to the Area note does the same |
+| An Area's Active projects list | Make it a project's main note, in `10 Projects/<Name>/`, with `area:` set |
+| A project's Notes list | Put it in the project folder. No `area:` needed |
+| Nowhere but backlinks | Link to it. A plain link puts the note on no list |
+
+A project's working notes, such as option tables and comparisons, go in its folder without `area:`, so the Area page shows the project and not its clutter. Reference that will outlive the project goes in Resources with `area:` set, linking to the project if that helps.
 
 ### MOCs (optional)
 
@@ -101,7 +112,7 @@ A recurring SP task, `Commonplace weekly review`, is the trigger. Process the in
    3. a note in Resources or a project folder, with `area:` set,
    4. or nothing. Cross it out or delete it.
 2. **Walk the projects.** Tick or delete to-dos. Move finished project folders to `40 Archive`.
-3. **Scan each Area's Open Items.** Tick what is done and delete what is dead.
+3. **Scan each Area's Open Items.** Tick what is done, delete what is dead, and start a project for any question that now has an end.
 
 ---
 
@@ -173,6 +184,6 @@ No community plugins are needed. Bases needs a current Obsidian version, on the 
 
 ### Templates
 
-1. **`Area`**: the four sections in §4, with the Notes list built in.
+1. **`Area`**: the four sections in §4, with the Active projects and Notes lists built in.
 2. **`Project`**: the `area:` property, the four sections in §4, with the Notes list built in.
 3. **`Note`**: only the `area:` property. Use it for anything in Resources.
