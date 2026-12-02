@@ -2,7 +2,7 @@
 
 Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture and [Super Productivity](https://github.com/johannesjo/super-productivity) for recurring chores.
 
-This repository is the empty vault: the folders, three templates, and [Commonplace Handbook.md](Commonplace%20Handbook.md). Read the handbook. It is short.
+This repository is the empty vault: the folders, four templates, and [Commonplace Handbook.md](Commonplace%20Handbook.md). Read the handbook. It is short.
 
 ## Getting started with iCloud
 
