@@ -44,6 +44,17 @@ Your `.obsidian/` folder is not versioned. To pull in updates:
 git fetch template && git merge template/main
 ```
 
+## Moving a 2.0 or 2.1 vault to 2.2
+
+Version 2.2 moves MOC membership from a body line to a `related:` property, allows `aliases:`, and limits `area:` to one Area per note.
+
+1. Make a dated copy of the vault folder.
+2. Bring in the new handbook and templates.
+3. In each note with a `Related: [[_<Topic> MOC]]` line, move the links into a `related:` list property and delete the line. Search for `Related:` to find them.
+4. In the Properties view, set `area` to Text and `related` to List.
+5. In any note whose `area:` lists more than one Area, keep the one you would look in first and link the others from the body.
+6. Rename any notes that share a title, prefixing project working notes with the project name.
+
 ## Moving an Iara 1.x vault to Commonplace 2.x
 
 Version 2.0 renamed the system from Iara to Commonplace, renumbered the folders, dropped daily notes, and removed `iara-template/`.

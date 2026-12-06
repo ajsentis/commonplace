@@ -1,6 +1,6 @@
 # The Commonplace Handbook
 
-**Version 2.0, 2026-12-01**
+**Version 2.2, 2026-12-06**
 
 Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture and Super Productivity (SP) for recurring chores. The name comes from the commonplace book: a personal record of facts, recipes, and how-tos kept for looking up later.
 
@@ -12,9 +12,9 @@ Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iar
 
 1. **Capture goes to the notebook or `00 Inbox`.** Nowhere else.
 2. **Every fact lives in one note.** Everywhere else links to it. Two copies of an IP address will eventually disagree.
-3. **Title a note with the words you will search for.**
+3. **Title a note with the words you will search for.** Titles are unique across the vault. Prefix a project's working notes with the project name: `Powder Room - Options`.
 4. **To-dos live in the note they belong to.** Recurring chores live in SP.
-5. **Resources stays flat.** Grouping comes from the `area:` property and links, not folders.
+5. **Resources stays flat.** Grouping comes from the `area:` and `related:` properties and links, not folders.
 6. **Weekly review, Sunday evening.** SP reminds you.
 7. **Sync is not backup.** Keep a copy that a deletion cannot reach: Time Machine, or a dated copy of the vault folder (Appendix).
 
@@ -72,7 +72,7 @@ A project is a folder: `10 Projects/Powder Room/`, with a main note `Powder Room
 | **Decisions** | Each decision with one line of why |
 | **Notes** | A built-in list of every other note in the project folder |
 
-Set `area:` on the main note to the Area it serves, for example `[[Home]]`, so the project appears in that Area's Active projects list.
+Set `area:` on the main note to the one Area it serves, for example `[[Home]]`, so the project appears in that Area's Active projects list.
 
 **Closing a project:** move the folder to `40 Archive`, and it drops off the Area's Active projects list. Before that, move anything still useful out of it: a fact into the Area note, or a note into Resources.
 
@@ -81,18 +81,21 @@ Set `area:` on the main note to the Area it serves, for example `[[Home]]`, so t
 Everything else worth keeping: reference, research, recipes, explainers, lists, manuals. There are no note types.
 
 1. Title it with the words you will search for.
-2. Set `area:` if it belongs to an Area. This is the one property worth filling in, and it is what makes the note appear on that Area's page. There are no tags: grouping comes from `area:` and folders, and finding comes from titles and search.
-3. Link to another note when the connection is obvious. Links are encouraged, not required.
-4. Keep a link to a web source, not a copy. Copy only what must survive, such as a manual or a warranty, as a PDF in `_attachments` embedded in a note.
+2. Set `area:` if it belongs to an Area. It holds one Area, and it is what makes the note appear on that Area's page. When a note seems to serve two Areas, pick the one you would look in first and link the other from the body, or send the note to a MOC.
+3. Set `related:` to each MOC the note belongs to. It holds as many MOCs as needed.
+4. Add `aliases:` only when the thing has a second name you also search for, such as `NAS` for `Synology DS920`. The quick switcher and link suggestions match aliases.
+5. There are no tags and no other properties: grouping comes from `area:`, `related:` and folders, and finding comes from titles, aliases and search.
+6. Link to another note when the connection is obvious. Links are encouraged, not required.
+7. Keep a link to a web source, not a copy. Copy only what must survive, such as a manual or a warranty, as a PDF in `_attachments` embedded in a note.
 
 ### Where a note shows up
 
 | To put a note on… | Do this |
 |---|---|
-| An Area's Notes list | Set `area:` to that Area. Any link to the Area note does the same |
+| An Area's Notes list | Set `area:` to that Area. One Area per note. Any link to the Area note also puts it on the list |
 | An Area's Active projects list | Make it a project's main note, in `10 Projects/<Name>/`, with `area:` set |
 | A project's Notes list | Put it in the project folder. No `area:` needed |
-| A MOC's Not yet grouped list | Add `Related: [[_<Topic> MOC]]` to it. It leaves the list once the MOC links to it |
+| A MOC's Not yet grouped list | Add `[[_<Topic> MOC]]` to its `related:` property. It leaves the list once the MOC links to it |
 | Nowhere but backlinks | Link to it. A plain link puts the note on no list |
 
 A project's working notes, such as option tables and comparisons, go in its folder without `area:`, so the Area page shows the project and not its clutter. Reference that will outlive the project goes in Resources with `area:` set, linking to the project if that helps.
@@ -101,7 +104,7 @@ A project's working notes, such as option tables and comparisons, go in its fold
 
 A Map of Content groups related notes and says in one sentence why each group belongs together. Write one when a topic in Resources reaches about ten notes and the Area's Notes list is no longer enough. Title it `_<Topic> MOC` (the underscore keeps MOCs at the top of Resources in the file tree), make it in Resources from the `MOC` template, and leave `area:` empty, since a topic can cut across Areas. An AI assistant can draft one from the notes. Check that each group's sentence says something the list of titles does not.
 
-To send a note to a MOC, add `Related: [[_<Topic> MOC]]` to it. A note can link to more than one MOC. It appears in the MOC's built-in **Not yet grouped** list until you link it under a group, and then drops off.
+To send a note to a MOC, add `[[_<Topic> MOC]]` to its `related:` property. A note can list as many MOCs as it needs. It appears in the MOC's built-in **Not yet grouped** list until you link it under a group, and then drops off.
 
 ---
 
@@ -126,7 +129,7 @@ A recurring SP task, `Commonplace weekly review`, is the trigger. Process the in
 2. **Search** (`Cmd/Ctrl+Shift+F`): type a phrase. The `task-todo:` operator searches only unticked checkboxes, for example `task-todo:furnace`.
 3. **The Area note:** its Notes list shows everything attached to it.
 
-When a search fails for a note you know exists, rename the note to the words you searched for.
+When a search fails for a note you know exists, rename the note if the words you searched for are better. If both names are in use, add the new words to its `aliases:` instead.
 
 ---
 
@@ -178,6 +181,7 @@ Before any bulk change, such as a migration or a script run across the vault, ma
 3. Files & Links, **New link format**: shortest path
 4. Files & Links, **Automatically update internal links**: on
 5. Core plugin **Templates**, template folder: `Templates`
+6. Properties view, property types: `area` as Text, `related` as List. `aliases` is a List already
 
 ### Core plugins
 
@@ -190,5 +194,5 @@ No community plugins are needed. Bases needs a current Obsidian version, on the 
 
 1. **`Area`**: the four sections in §4, with the Active projects and Notes lists built in.
 2. **`Project`**: the `area:` property, the four sections in §4, with the Notes list built in.
-3. **`Note`**: only the `area:` property. Use it for anything in Resources.
+3. **`Note`**: the `area:` and `related:` properties. Use it for anything in Resources.
 4. **`MOC`**: an intro line, a Groups section, and the Not yet grouped list built in.
