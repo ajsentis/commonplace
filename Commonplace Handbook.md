@@ -2,7 +2,7 @@
 
 **Version 2.2, 2026-12-06**
 
-Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture and Super Productivity (SP) for recurring chores. The name comes from the commonplace book: a personal record of facts, recipes, and how-tos kept for looking up later.
+Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture. The name comes from the commonplace book: a personal record of facts, recipes, and how-tos kept for looking up later.
 
 Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iara, is in git history.
 
@@ -15,7 +15,8 @@ Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iar
 3. **Title a note with the words you will search for.** Titles are unique across the vault. Prefix a project's working notes with the project name: `New Shower Tile - Options`.
 4. **To-dos live in the note they belong to.**
 5. **Resources stays flat.** Grouping comes from the `area:` and `related:` properties and links, not folders.
-6. **Weekly review.**  Clean up any orphaned notes and to clean up pocket notebook entries
+6. **Weekly review.** Empty the inbox and the notebook, and clean up orphaned notes.
+
 ---
 
 ## 2. Components
@@ -105,7 +106,7 @@ To send a note to a MOC, add `[[_<Topic> MOC]]` to its `related:` property. A no
 
 ---
 
-## 5. Weekly review: 10 minutes, Sunday evening
+## 5. Weekly review: 10 minutes
 
 1. **Empty the inbox.** That means every notebook page since the last review, plus `00 Inbox`. Each item becomes one of these:
    1. a to-do in a project or Area note,
@@ -115,6 +116,7 @@ To send a note to a MOC, add `[[_<Topic> MOC]]` to its `related:` property. A no
 2. **Walk the projects.** Tick or delete to-dos. Move finished project folders to `40 Archive`.
 3. **Scan each Area's Open Items.** Tick what is done, delete what is dead, and start a project for any question that now has an end.
 4. **File each MOC's Not yet grouped notes** into a group.
+5. **Clean up orphaned notes:** notes on no list that nothing links to. Give each an `area:`, a `related:` MOC, or a link from another note, or delete it.
 
 ---
 
@@ -129,7 +131,7 @@ When a search fails for a note you know exists, rename the note if the words you
 
 ---
 
-## 8. Changing Commonplace
+## 7. Changing Commonplace
 
 Change this handbook whenever something causes friction, and bump the version: minor for a tweak, major for a restructure. Keep it short. When a change adds a rule, look for one to remove.
 
