@@ -4,8 +4,6 @@
 
 Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture. The name comes from the commonplace book: a personal record of facts, recipes, and how-tos kept for looking up later.
 
-Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iara, is in git history.
-
 ---
 
 ## 1. Rules
