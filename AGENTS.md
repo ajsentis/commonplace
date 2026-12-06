@@ -10,12 +10,11 @@ The vault is a folder of Markdown files read by Obsidian. The owner reads it on 
 
 1. **Report first, change second.** For cleanups and audits, produce the report, then apply only the fixes the user approves.
 2. **Never delete a note or attachment without explicit approval.** Propose it, with the reason.
-3. **Back up before bulk changes.** Before any change that touches more than a few files: in a git vault, confirm the working tree is clean and commit; otherwise ask the user to make a dated copy of the vault folder outside iCloud, and wait.
+3. **Make changes recoverable.** Before any change that touches more than a few files: in a git vault, confirm the working tree is clean and commit; otherwise ask the user to make a copy of the vault folder, and wait. iCloud sync copies a bad edit to every device.
 4. **Moves and renames do not update links when you make them.** Obsidian rewrites links only for moves made inside Obsidian. After any rename, rewrite every link to the old name yourself (§4.3).
 5. **Do not touch** `.obsidian/`, `Templates/` (unless asked), `Commonplace Handbook.md` (unless asked), or the ```` ```base ```` code blocks inside notes. Those blocks are queries; editing them breaks the lists the user relies on.
 6. **Preserve the user's text.** Change only what the task requires. Do not reformat, reorder, or rewrite prose.
 7. **Stop on sync artifacts.** If you find `*.icloud` placeholder files, notes are not downloaded: stop and tell the user to set the vault folder to Keep Downloaded. Files named like `Note 2.md` beside `Note.md` may be sync conflicts: report them, do not merge them yourself.
-8. **Do not create or edit chores in Super Productivity (SP).** SP holds recurring chores; the vault holds everything else.
 
 ---
 
@@ -67,7 +66,7 @@ No tags. Obsolete fields from older versions: `status`, `sp-project`, `external`
 
 1. A title is the words the user would search for.
 2. Every filename is unique across the vault, `Templates/` excepted. Links resolve by filename (shortest-path format), so two notes with one name make links ambiguous.
-3. Working notes inside a project folder are prefixed with the project name: `Powder Room - Options.md`.
+3. Working notes inside a project folder are prefixed with the project name: `New Shower Tile - Options.md`.
 4. MOCs are named `_<Topic> MOC.md` and live in `30 Resources/`.
 
 ### 3.3 How notes appear on lists
@@ -166,8 +165,9 @@ Read-only. Produce a report grouped by check, with file paths, and a proposed fi
 17. MOCs and their count of Not yet grouped notes (§3.3). Propose a group for each.
 18. Topics in `30 Resources/` with about ten or more notes sharing a theme and no MOC: candidates for a MOC.
 19. Empty notes.
+20. Orphaned notes (§4.7).
 
-Do not judge notes without `area` or `related` as errors: they are allowed.
+A note without `area` or `related` is not an error by itself. It is an orphan only when it meets the definition in §4.7.
 
 ### 4.6 Draft a MOC
 
@@ -175,6 +175,16 @@ Do not judge notes without `area` or `related` as errors: they are allowed.
 2. Write the intro sentence. Group the notes under `### <Group>` headings, each with one sentence saying something the titles alone do not.
 3. Add `"[[_<Topic> MOC]]"` to each member note's `related:` list.
 4. Leave `area` empty.
+
+### 4.7 Weekly review
+
+The handbook's weekly review (§5 and rule 6) is the user's. An agent can prepare it. Produce one report, then apply approved changes:
+
+1. **Inbox:** proposals for every note in `00 Inbox/` (§4.4). Notebook pages are the user's to transcribe.
+2. **Orphaned notes:** notes outside `00 Inbox/`, `20 Areas/`, `40 Archive/` and `Templates/` that are on no list and nothing links to: no `area`, no `related`, not in a project folder, not a MOC, and no incoming links. For each, propose `area`, `related`, a link from a related note, a move to a project folder, or deletion.
+3. **Projects:** unticked to-dos per project, and projects that look finished (§4.5, checks 15 and 16).
+4. **Areas:** `## Open Items` checkboxes per Area, flagging questions that now look like projects (§4.1), and maintenance lines that are due (§4.5, check 14).
+5. **MOCs:** Not yet grouped notes per MOC, with a proposed group for each.
 
 ---
 
