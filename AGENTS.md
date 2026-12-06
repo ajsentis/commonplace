@@ -60,7 +60,7 @@ aliases:
 ---
 ```
 
-No tags. Obsolete fields from older versions: `status`, `sp-project`, `external`, `created`, `tags`. Remove them when editing a note for another reason; report them in audits.
+No tags.
 
 ### 3.2 Titles
 
@@ -149,23 +149,22 @@ Read-only. Produce a report grouped by check, with file paths, and a proposed fi
 5. Duplicate filenames (§3.2).
 6. `area` values that are not exactly one quoted link, or that point to a note outside `20 Areas/`. Links into `40 Archive/` mean the Area was retired: list these separately, as information.
 7. `related` values pointing to anything other than an existing `_<Topic> MOC`.
-8. Body lines of the form `Related: [[…]]` (pre-2.2 format). Fix: move the links into `related:` and delete the line.
-9. Obsolete properties (§3.1) and any property not in §3.1.
-10. Working notes in project folders without the project-name prefix.
-11. Project main notes without `area` or `started`.
+8. Properties not in §3.1.
+9. Working notes in project folders without the project-name prefix.
+10. Project main notes without `area` or `started`.
 
 **Links**
-12. Links whose target file does not exist.
-13. Attachments in `_attachments/` that no note embeds or links to. Report only.
+11. Links whose target file does not exist.
+12. Attachments in `_attachments/` that no note embeds or links to. Report only.
 
 **Maintenance**
-14. Dated lines in Area `## Overview` sections whose interval has elapsed (for example `every 90 days, last done 2026-08-01`). List them as due.
-15. Projects whose to-dos are all ticked: candidates to close (§4.2).
-16. Projects with no change in 60 days, if file history is available.
-17. MOCs and their count of Not yet grouped notes (§3.3). Propose a group for each.
-18. Topics in `30 Resources/` with about ten or more notes sharing a theme and no MOC: candidates for a MOC.
-19. Empty notes.
-20. Orphaned notes (§4.7).
+13. Dated lines in Area `## Overview` sections whose interval has elapsed (for example `every 90 days, last done 2026-08-01`). List them as due.
+14. Projects whose to-dos are all ticked: candidates to close (§4.2).
+15. Projects with no change in 60 days, if file history is available.
+16. MOCs and their count of Not yet grouped notes (§3.3). Propose a group for each.
+17. Topics in `30 Resources/` with about ten or more notes sharing a theme and no MOC: candidates for a MOC.
+18. Empty notes.
+19. Orphaned notes (§4.7).
 
 A note without `area` or `related` is not an error by itself. It is an orphan only when it meets the definition in §4.7.
 
@@ -182,8 +181,8 @@ The handbook's weekly review (§5 and rule 6) is the user's. An agent can prepar
 
 1. **Inbox:** proposals for every note in `00 Inbox/` (§4.4). Notebook pages are the user's to transcribe.
 2. **Orphaned notes:** notes outside `00 Inbox/`, `20 Areas/`, `40 Archive/` and `Templates/` that are on no list and nothing links to: no `area`, no `related`, not in a project folder, not a MOC, and no incoming links. For each, propose `area`, `related`, a link from a related note, a move to a project folder, or deletion.
-3. **Projects:** unticked to-dos per project, and projects that look finished (§4.5, checks 15 and 16).
-4. **Areas:** `## Open Items` checkboxes per Area, flagging questions that now look like projects (§4.1), and maintenance lines that are due (§4.5, check 14).
+3. **Projects:** unticked to-dos per project, and projects that look finished (§4.5, checks 14 and 15).
+4. **Areas:** `## Open Items` checkboxes per Area, flagging questions that now look like projects (§4.1), and maintenance lines that are due (§4.5, check 13).
 5. **MOCs:** Not yet grouped notes per MOC, with a proposed group for each.
 
 ---
