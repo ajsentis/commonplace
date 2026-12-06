@@ -4,15 +4,17 @@ Commonplace is PARA in an Obsidian vault, with a pocket notebook for capture and
 
 This repository is the empty vault: the folders, four templates, and [Commonplace Handbook.md](Commonplace%20Handbook.md). Read the handbook. It is short.
 
+[AGENTS.md](AGENTS.md) restates the handbook for AI agents, such as Claude Code run in the vault folder: the schema, safety rules, and procedures for project spin-up, closing, inbox processing, and periodic audits. `CLAUDE.md` points Claude Code at it.
+
 ## Getting started with iCloud
 
 1. In Obsidian on the Mac, create a new vault and choose **Store in iCloud**. It lands in `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/<VaultName>`.
-2. Download this repository as a ZIP (**Code → Download ZIP**), and copy its folders, `Templates/` and `Commonplace Handbook.md` into the vault.
+2. Download this repository as a ZIP (**Code → Download ZIP**), and copy its folders, `Templates/`, `Commonplace Handbook.md`, `AGENTS.md` and `CLAUDE.md` into the vault.
 3. In Finder, right-click the vault folder and choose **Keep Downloaded**.
 4. Apply the settings in the handbook's Appendix, and set up a backup as it describes. iCloud syncs, but it does not back up.
 5. Open the vault on the phone from Obsidian's iCloud vault list.
 
-**Updates:** when the handbook changes, download `Commonplace Handbook.md` and anything changed in `Templates/` from GitHub, and copy them over your vault's copies. Nothing else in the vault is touched.
+**Updates:** when the handbook changes, download `Commonplace Handbook.md`, `AGENTS.md`, and anything changed in `Templates/` from GitHub, and copy them over your vault's copies. Nothing else in the vault is touched.
 
 ## Getting started with git
 
