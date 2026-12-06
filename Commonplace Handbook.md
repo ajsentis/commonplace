@@ -40,7 +40,7 @@ When the notebook is not on you, create a note in Obsidian. It lands in `00 Inbo
 | `10 Projects` | One folder per active project |
 | `20 Areas` | One note per ongoing responsibility: `Home`, `Homelab`, `Finances`, `Kids` |
 | `30 Resources` | Everything else worth keeping. Flat |
-| `40 Archive` | Finished projects and retired Areas |
+| `40 Archive` | Finished projects. Never Areas |
 | `Templates` | `Area`, `Project`, `Note`, `MOC` |
 | `_attachments` | Images, PDFs, scans |
 
@@ -52,7 +52,7 @@ When the notebook is not on you, create a note in Obsidian. It lands in `00 Inbo
 
 ### Area notes
 
-One note per responsibility, from the `Area` template. It holds the present, not a history, so overwrite lines when they change.
+One note per responsibility, from the `Area` template. It holds the present, not a history, so overwrite lines when they change. An Area is never retired or archived: when a responsibility ends, say so in its Overview and leave it in `20 Areas`, so every `area:` link keeps working.
 
 | Section | Holds |
 |---|---|

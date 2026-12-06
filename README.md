@@ -46,7 +46,7 @@ git fetch template && git merge template/main
 
 ## Moving a 2.0 or 2.1 vault to 2.2
 
-Version 2.2 moves MOC membership from a body line to a `related:` property, allows `aliases:`, and limits `area:` to one Area per note.
+Version 2.2 moves MOC membership from a body line to a `related:` property, allows `aliases:`, and limits `area:` to one Area per note, and stops retiring Areas.
 
 1. Make a dated copy of the vault folder.
 2. Bring in the new handbook and templates.
@@ -54,6 +54,7 @@ Version 2.2 moves MOC membership from a body line to a `related:` property, allo
 4. In the Properties view, set `area` to Text and `related` to List.
 5. In any note whose `area:` lists more than one Area, keep the one you would look in first and link the others from the body.
 6. Rename any notes that share a title, prefixing project working notes with the project name.
+7. Move any Area notes in `40 Archive` back to `20 Areas`. Areas are no longer retired.
 
 ## Moving an Iara 1.x vault to Commonplace 2.x
 
