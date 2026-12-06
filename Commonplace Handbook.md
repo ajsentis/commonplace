@@ -11,13 +11,11 @@ Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iar
 ## 1. Rules
 
 1. **Capture goes to the notebook or `00 Inbox`.** Nowhere else.
-2. **Every fact lives in one note.** Everywhere else links to it. Two copies of an IP address will eventually disagree.
-3. **Title a note with the words you will search for.** Titles are unique across the vault. Prefix a project's working notes with the project name: `Powder Room - Options`.
-4. **To-dos live in the note they belong to.** Recurring chores live in SP.
+2. **Every fact lives in one note.** Everywhere else links to it.
+3. **Title a note with the words you will search for.** Titles are unique across the vault. Prefix a project's working notes with the project name: `New Shower Tile - Options`.
+4. **To-dos live in the note they belong to.**
 5. **Resources stays flat.** Grouping comes from the `area:` and `related:` properties and links, not folders.
-6. **Weekly review, Sunday evening.** SP reminds you.
-7. **Sync is not backup.** Keep a copy that a deletion cannot reach: Time Machine, or a dated copy of the vault folder (Appendix).
-
+6. **Weekly review.**  Clean up any orphaned notes and to clean up pocket notebook entries
 ---
 
 ## 2. Components
@@ -26,7 +24,6 @@ Version 2.0 is a rewrite, and the first under this name. Version 1.0, called Iar
 |---|---|
 | **Pocket notebook** | Anything, captured away from a screen |
 | **Obsidian** | Everything kept: projects, areas, reference, to-dos |
-| **Super Productivity** | Recurring chores, including the weekly review |
 
 When the notebook is not on you, create a note in Obsidian. It lands in `00 Inbox`.
 
@@ -38,7 +35,7 @@ When the notebook is not on you, create a note in Obsidian. It lands in `00 Inbo
 |---|---|
 | `00 Inbox` | Unprocessed captures. The default location for new notes. Emptied weekly |
 | `10 Projects` | One folder per active project |
-| `20 Areas` | One note per ongoing responsibility: `Home`, `Homelab`, `Finances`, `Kids` |
+| `20 Areas` | One note per ongoing responsibility: `Home`, `Finances`, `Kids` |
 | `30 Resources` | Everything else worth keeping. Flat |
 | `40 Archive` | Finished projects and retired Areas |
 | `Templates` | `Area`, `Project`, `Note`, `MOC` |
@@ -110,8 +107,6 @@ To send a note to a MOC, add `[[_<Topic> MOC]]` to its `related:` property. A no
 
 ## 5. Weekly review: 10 minutes, Sunday evening
 
-A recurring SP task, `Commonplace weekly review`, is the trigger. Process the inbox at any other time too. Sunday is only the minimum.
-
 1. **Empty the inbox.** That means every notebook page since the last review, plus `00 Inbox`. Each item becomes one of these:
    1. a to-do in a project or Area note,
    2. a line in an Area note,
@@ -131,13 +126,6 @@ A recurring SP task, `Commonplace weekly review`, is the trigger. Process the in
 
 When a search fails for a note you know exists, rename the note if the words you searched for are better. If both names are in use, add the new words to its `aliases:` instead.
 
----
-
-## 7. Super Productivity
-
-SP holds recurring chores and nothing else. Organize it however works. No name in SP needs to match the vault.
-
-When you tick a chore whose last-done date is tracked in an Area note, update the date there.
 
 ---
 
@@ -164,15 +152,6 @@ _attachments/
 ### Where the vault lives
 
 The vault syncs through iCloud. On a Mac it sits at `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/<VaultName>`, and Obsidian on the phone opens the same folder. In Finder, set the vault folder to **Keep Downloaded**, so no note becomes a cloud-only placeholder that search and other tools cannot read.
-
-### Backup
-
-iCloud copies a deletion or a corrupted file to every device, so it does not protect the vault (rule 7). Use one of these:
-
-1. **Time Machine.** It backs up only files stored on the Mac, so keep the folder downloaded. Once, open a backup and confirm the vault folder is in it.
-2. **A dated copy** of the vault folder, made at the first weekly review of each month and kept outside iCloud.
-
-Before any bulk change, such as a migration or a script run across the vault, make a dated copy first.
 
 ### Settings
 
